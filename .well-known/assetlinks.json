@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "it.aurixapp.app",
+      "sha256_cert_fingerprints": [
+        "E0:9E:18:FD:DD:BC:CF:AF:9E:BB:41:D9:54:4A:E7:3C:8E:90:9F:1C:A1:27:BA:50:2B:20:1B:E0:1A:B8:CD:D3",
+        "94:47:88:FB:9D:41:41:75:80:CA:9D:CF:57:3B:01:1B:A1:9B:BC:7E:63:5F:3C:FF:69:80:6F:E7:EE:51:DC:7D",
+        "70:87:1F:46:BF:31:58:06:3A:36:24:35:A2:28:FA:33:8F:0E:23:BC:DC:35:45:27:54:8B:41:CA:11:61:EA:E2"
+      ]
+    }
+  }
+]

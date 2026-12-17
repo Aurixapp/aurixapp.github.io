@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurix</title>
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png?v=20261216b">
+  <link rel="stylesheet" href="css/style.css?v=20261216b">
+</head>
+<body data-page="delete" data-title="del.title">
+  <header id="topbar"></header>
+  <main class="doc">
+    <div class="wrap">
+      <h1 data-i18n="del.title"></h1>
+      <p class="updated" data-i18n="del.lead"></p>
+
+      <h2 data-i18n="del.appTitle"></h2>
+      <ol class="steps-list">
+        <li data-i18n="del.app1"></li>
+        <li data-i18n="del.app2"></li>
+        <li data-i18n="del.app3"></li>
+      </ol>
+
+      <h2 data-i18n="del.whatTitle"></h2>
+      <p data-i18n="del.what"></p>
+
+      <h2 data-i18n="del.formTitle"></h2>
+      <p data-i18n="del.formLead"></p>
+      <form id="delete-form" class="form" novalidate>
+        <label for="email" data-i18n="del.email"></label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="nickname" data-i18n="del.nickname"></label>
+        <input id="nickname" name="nickname" type="text" maxlength="20">
+        <label for="reason" data-i18n="del.reason"></label>
+        <textarea id="reason" name="reason" maxlength="500"></textarea>
+        <!-- Campo trappola per i robot: le persone non lo vedono e lo lasciano vuoto. -->
+        <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <label class="check"><input type="checkbox" name="confirm"><span data-i18n="del.confirm"></span></label>
+        <button class="btn" type="submit" data-i18n="del.send"></button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="js/texts.js?v=20261216b"></script>
+  <script src="js/site.js?v=20261216b"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurix</title>
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="img/favicon.png?v=20261216b">
+  <link rel="stylesheet" href="css/style.css?v=20261216b">
+</head>
+<!-- Pagina aperta dal link "Confirm email" dell'email di registrazione.
+     Il link dell'email porta QUI (aurixapp.it, non supabase.co: i filtri antispam preferiscono link dello
+     stesso dominio del mittente) con ?token_hash=…&type=email. La pagina chiede a Supabase di confermare
+     (chiave Publishable, pubblica come nell'app) e mostra il risultato. Non salva nessun dato.
+     Vecchi link (passati da supabase.co): il risultato arriva dopo il # e la pagina lo legge e basta. -->
+<body data-page="confirmed" data-title="ok.title">
+  <header id="topbar"></header>
+  <main class="doc">
+    <div class="wrap">
+      <img class="mark" src="img/aurix-mark.svg?v=20261216b" alt="" style="width:72px;height:auto;margin-bottom:12px">
+      <div id="ok-checking" hidden>
+        <p data-i18n="ok.checking"></p>
+      </div>
+      <div id="ok-success">
+        <h1 data-i18n="ok.title"></h1>
+        <p class="updated" data-i18n="ok.lead"></p>
+        <p data-i18n="ok.next"></p>
+      </div>
+      <div id="ok-error" hidden>
+        <p data-i18n="ok.error"></p>
+      </div>
+      <p data-i18n="ok.help"></p>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script>
+    (function () {
+      var SUPABASE_URL = 'https://gdklnpmhmcuwzluiefiy.supabase.co';
+      var PUBLISHABLE_KEY = 'sb_publishable_-g7edxATepXDiR61QODiOg_lGa4nY1y';
+      var show = function (id) {
+        ['ok-checking', 'ok-success', 'ok-error'].forEach(function (x) { document.getElementById(x).hidden = x !== id; });
+      };
+      var params = new URLSearchParams(location.search);
+      var tokenHash = params.get('token_hash');
+      var hash = location.hash || '';
+      if (tokenHash) {
+        show('ok-checking');
+        history.replaceState(null, '', location.pathname); // il codice non resta nella barra degli indirizzi
+        fetch(SUPABASE_URL + '/auth/v1/verify', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', apikey: PUBLISHABLE_KEY },
+          body: JSON.stringify({ type: params.get('type') || 'email', token_hash: tokenHash })
+        }).then(function (r) { show(r.ok ? 'ok-success' : 'ok-error'); })
+          .catch(function () { show('ok-error'); });
+      } else if (/error/.test(hash)) {
+        show('ok-error');
+      }
+      if (hash) history.replaceState(null, '', location.pathname + location.search);
+    })();
+  </script>
+  <script src="js/texts.js?v=20261216b"></script>
+  <script src="js/site.js?v=20261216b"></script>
+</body>
+</html>

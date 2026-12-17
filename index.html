@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurix</title>
+  <meta name="description" content="Aurix – Your world. Your people. Your Aura.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png?v=20261216b">
+  <link rel="apple-touch-icon" href="img/icon.png?v=20261216b">
+  <link rel="stylesheet" href="css/style.css?v=20261216b">
+</head>
+<body data-page="home" data-title="home.title">
+  <header id="topbar"></header>
+
+  <main>
+    <!-- Hero: logo, slogan, tasti store e tre telefoni disegnati -->
+    <section class="hero">
+      <div class="glow violet"></div>
+      <div class="glow magenta"></div>
+      <div class="wrap">
+        <div>
+          <img class="hero-logo" src="img/aurix-logo.svg?v=20261216b" alt="Aurix">
+          <h1 class="slogan" data-i18n="home.slogan"></h1>
+          <p class="lead" data-i18n="home.lead"></p>
+          <div class="store-row">
+            <!-- Badge ufficiale Apple (servito da Apple, lingua scelta in site.js). Quando l'app è sull'App Store:
+                 trasformare lo <span> in <a href="https://apps.apple.com/app/idNUMERO"> -->
+            <span class="appstore-badge"><img data-appstore-badge alt="Download on the App Store"></span>
+            <span class="store-btn soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#B89CFF" d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.6-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>
+              <span><small data-i18n="store.soon"></small><strong data-i18n="store.play"></strong></span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Tre telefoni a ventaglio: Richieste, Discover, profilo di un amico (foto generate con IA, persone maggiorenni) -->
+        <div class="fan" aria-hidden="true">
+          <div class="phone side left">
+            <div class="phone-top"><span class="ptitle" data-i18n="phone.requests"></span><span class="balance"><img src="img/aurix-mark.svg?v=20261216b" alt="">1.250</span></div>
+            <div class="req-wide">
+              <div class="photo" style="background-image:url('img/people/jakub.jpg?v=20261216b')"><span class="tag"><img src="img/aurix-mark.svg?v=20261216b" alt="">AURA LIKE</span></div>
+              <div class="meta"><b>Jakub, 19</b><small><i class="flag cz"></i><span data-i18n="c.CZ"></span></small></div>
+              <div class="btns"><span>✕</span><span class="ok">✓</span></div>
+            </div>
+            <div class="req-row">
+              <div class="mini" style="background-image:url('img/people/katya.jpg?v=20261216b')"><b>Katya, 18</b></div>
+              <div class="mini" style="background-image:url('img/people/nikola.jpg?v=20261216b')"><b>Nikola, 18</b></div>
+            </div>
+          </div>
+          <div class="phone side right">
+            <div class="phone-top"><span class="ptitle">‹</span><span class="ptitle">⋯</span></div>
+            <div class="prof-photo" style="background-image:url('img/people/alina.jpg?v=20261216b')"></div>
+            <div class="prof-info">
+              <b>Alina, 19</b><small><i class="flag ua"></i><span data-i18n="c.UA"></span></small>
+              <div class="socials"><span class="soc ig">&#xf16d;</span><span class="soc tt">&#xe07b;</span><span class="soc sc">&#xf2ab;</span><span class="soc tg">&#xf2c6;</span></div>
+            </div>
+          </div>
+          <div class="phone main">
+            <div class="phone-top">
+              <span class="ico"></span>
+              <span class="balance"><img src="img/aurix-mark.svg?v=20261216b" alt="">1.250</span>
+            </div>
+            <div class="phone-card" style="background-image:url('img/people/zofia.jpg?v=20261216b')">
+              <span class="tag"><img src="img/aurix-mark.svg?v=20261216b" alt=""><span data-i18n="phone.featured"></span></span>
+              <div class="info">
+                <b>Zofia, 19</b>
+                <span><i class="flag pl"></i><span data-i18n="c.PL"></span></span>
+                <div class="chips"><i data-i18n="phone.music"></i><i data-i18n="phone.travel"></i><i data-i18n="phone.photo"></i></div>
+              </div>
+            </div>
+            <div class="phone-actions">
+              <span>↺</span>
+              <span class="big">✕</span>
+              <span class="big like">♥</span>
+              <span class="aura"><img src="img/aurix-mark.svg?v=20261216b" alt=""></span>
+            </div>
+          </div>
+          <div class="like-stamp">LIKE</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Persone da tutto il mondo: card che scorrono da sole (riempite da js/site.js?v=20261216b) -->
+    <section class="people">
+      <div class="wrap">
+        <h2 class="section-title reveal" data-i18n="home.peopleTitle"></h2>
+        <p class="section-sub reveal" data-i18n="home.peopleSub"></p>
+      </div>
+      <div class="marquee" aria-hidden="true"><div class="track" id="people-track"></div></div>
+    </section>
+
+    <!-- Come funziona -->
+    <section id="how">
+      <div class="wrap">
+        <h2 class="section-title reveal" data-i18n="home.howTitle"></h2>
+        <p class="section-sub reveal" data-i18n="home.howSub"></p>
+        <div class="steps">
+          <div class="card reveal"><div class="emoji">✨</div><div class="num">01</div><h3 data-i18n="home.step1.t"></h3><p data-i18n="home.step1.p"></p></div>
+          <div class="card reveal"><div class="emoji">💜</div><div class="num">02</div><h3 data-i18n="home.step2.t"></h3><p data-i18n="home.step2.p"></p></div>
+          <div class="card reveal"><div class="emoji">🔗</div><div class="num">03</div><h3 data-i18n="home.step3.t"></h3><p data-i18n="home.step3.p"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sicurezza -->
+    <section id="safety" class="safety">
+      <div class="wrap">
+        <h2 class="section-title reveal" data-i18n="home.safetyTitle"></h2>
+        <p class="section-sub reveal" data-i18n="home.safetySub"></p>
+        <div class="safety-grid">
+          <div class="safety-item reveal"><span class="dot">📵</span><div><h3 data-i18n="home.safe1.t"></h3><p data-i18n="home.safe1.p"></p></div></div>
+          <div class="safety-item reveal"><span class="dot">🔒</span><div><h3 data-i18n="home.safe2.t"></h3><p data-i18n="home.safe2.p"></p></div></div>
+          <div class="safety-item reveal"><span class="dot">🌍</span><div><h3 data-i18n="home.safe3.t"></h3><p data-i18n="home.safe3.p"></p></div></div>
+          <div class="safety-item reveal"><span class="dot">📷</span><div><h3 data-i18n="home.safe4.t"></h3><p data-i18n="home.safe4.p"></p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Invito finale -->
+    <section class="cta">
+      <div class="wrap reveal">
+        <img class="mark" src="img/aurix-mark.svg?v=20261216b" alt="">
+        <h2 class="section-title" data-i18n="home.ctaTitle"></h2>
+        <p class="section-sub" style="margin-bottom:0" data-i18n="home.ctaSub"></p>
+        <div class="store-row">
+          <!-- Badge ufficiale Apple (servito da Apple, lingua scelta in site.js). Quando l'app è sull'App Store:
+                 trasformare lo <span> in <a href="https://apps.apple.com/app/idNUMERO"> -->
+            <span class="appstore-badge"><img data-appstore-badge alt="Download on the App Store"></span>
+            <span class="store-btn soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#B89CFF" d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.6-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>
+              <span><small data-i18n="store.soon"></small><strong data-i18n="store.play"></strong></span>
+            </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+  <script src="js/texts.js?v=20261216b"></script>
+  <script src="js/site.js?v=20261216b"></script>
+</body>
+</html>
