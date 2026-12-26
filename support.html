@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Si scrive a mano solo la parte main: testata, barra, piè di pagina e testi inglesi li mette scripts/web-prepara.cjs -->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support – Aurix</title>
+  <meta name="description" content="Answers about your Aurix account, AURA, photos and safety, or write to us.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurix">
+  <meta property="og:title" content="Support – Aurix">
+  <meta property="og:description" content="Answers about your Aurix account, AURA, photos and safety, or write to us.">
+  <meta property="og:url" content="https://aurixapp.it/support.html">
+  <meta property="og:image" content="https://aurixapp.it/img/link.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aurix. Your world. Your people. Your Aura.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="preload" href="fonts/Fredoka_600.woff?v=fb40c866" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=4381e31c">
+  <script src="js/texts.js?v=ae7b4b99" defer></script>
+  <script src="js/site.js?v=bac81ecf" defer></script>
+</head>
+<body data-page="support" data-title="sup.title" data-desc="sup.desc">
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="img/aurix-logo.svg" alt="Aurix"></a>
+      <nav>
+        <a class="hide-sm" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <div class="lang" hidden><button class="lang-btn" type="button" aria-expanded="false" aria-controls="lang-menu"></button><div class="lang-menu" id="lang-menu"></div></div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc support">
+    <div class="wrap">
+      <h1 data-i18n="sup.hello">Hi! Need a hand?</h1>
+      <p class="updated" data-i18n="sup.lead">Pick what you need, or find the answer below.</p>
+
+      <div class="sup-actions">
+        <a class="sup-main" href="mailto:support@aurixapp.it">
+          <span data-i18n="sup.write">✉️ Write to us</span><small>support@aurixapp.it</small>
+        </a>
+        <a class="sup-dark" data-mail-subject="sup.reportSubject" href="mailto:support@aurixapp.it">
+          <span data-i18n="sup.report">🚩 Report a problem</span><small data-i18n="sup.reportSub">A profile, a bug, a payment</small>
+        </a>
+        <a class="sup-del" href="delete-account.html">
+          <span data-i18n="sup.delete">🗑️ Delete account</span><small data-i18n="sup.deleteSub">In the app or with the form</small>
+        </a>
+      </div>
+
+      <h2 data-i18n="sup.faqTitle">Frequently asked questions</h2>
+      <details><summary data-i18n="sup.q1">I didn’t get the confirmation email</summary><p data-i18n="sup.a1">Check your Spam and Promotions folders: the email comes from <b>noreply@aurixapp.it</b>. If it’s not there after 10 minutes, try signing up again or write to us.</p></details>
+      <details><summary data-i18n="sup.q2">I forgot my password</summary><p data-i18n="sup.a2">On the sign-in screen tap <b>Forgot your password?</b>: we’ll email you a code to choose a new one.</p></details>
+      <details><summary data-i18n="sup.q3">My photo is “pending”</summary><p data-i18n="sup.a3">Every photo is checked before it shows up. It usually takes a few seconds; sometimes a person checks it and it takes a little longer.</p></details>
+      <details><summary data-i18n="sup.q4">I bought AURA but I don’t see them</summary><p data-i18n="sup.a4">Your AURA usually arrives within a few minutes: wait a little, then close and reopen the app. Still missing? Open your wallet, go to the shop and tap <b>Restore purchases</b>: we check your recent payments again. If that doesn’t help, write to us with your Apple receipt. Refunds are handled by Apple: <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p></details>
+      <details><summary data-i18n="sup.q5">How do I earn AURA?</summary><p data-i18n="sup.a5">Every day you get a free bonus in your wallet. You can earn more by watching <b>videos</b> (each one is worth more than the last) and when a friend you invited completes their profile. You can also buy them in the shop. And <b>new ways</b> to earn even more are coming soon ✨</p></details>
+      <details><summary data-i18n="sup.q6">How do I report or block someone?</summary><p data-i18n="sup.a6">On any profile tap <b>⋯</b> and choose <b>Report</b> or <b>Block</b>. We review reports within 24 hours. If someone is in danger, contact the authorities right away.</p></details>
+      <details><summary data-i18n="sup.q7">How do I delete my account?</summary><p data-i18n="sup.a7">In the app: <b>My profile</b> → <b>Other</b> → <b>Delete account</b>. If you no longer have the app, use the <a href="delete-account.html">deletion form</a>.</p></details>
+      <!-- Solo con la 1.0.2 fuori (APP_LIVE): prima il VIP non c'è -->
+      <details data-live hidden><summary data-i18n="sup.q8">How do I cancel VIP?</summary><p data-i18n="sup.a8">On your iPhone open <b>Settings</b>, tap your name, then <b>Subscriptions</b> → <b>Aurix</b>. Or in the app: VIP page → <b>Manage subscription</b>. Do it at least 24 hours before it renews: VIP stays active until the end of the period you’ve paid for. Deleting the app or your account doesn’t cancel the subscription.</p></details>
+
+      <p class="sup-tip" data-i18n="sup.tip">When you write to us, include your nickname and phone model: it helps us help you faster.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <img src="img/aurix-logo.svg" alt="Aurix">
+      <nav>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav.terms">Terms</a>
+        <a href="guidelines.html" data-i18n="nav.guidelines">Guidelines</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="delete-account.html" data-i18n="nav.delete">Delete account</a>
+        <a href="child-safety.html" data-i18n="nav.childSafety">Child safety</a>
+        <a href="intimate-images.html" data-i18n="nav.intimate">Intimate images</a>
+      </nav>
+      <span data-i18n="footer.rights">© 2026 Aurix · VAT IT18809211008</span>
+    </div>
+  </footer>
+</body>
+</html>

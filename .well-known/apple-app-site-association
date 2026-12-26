@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "67S8XYPFTR.it.aurixapp.app"
+        ],
+        "components": [
+          {
+            "/": "/email-confirmed*",
+            "comment": "Conferma dell'email di registrazione: apre l'app Aurix"
+          },
+          {
+            "/": "/moderation/*",
+            "comment": "Tasto delle email di moderazione: apre la Moderazione nell'app"
+          }
+        ]
+      }
+    ]
+  }
+}

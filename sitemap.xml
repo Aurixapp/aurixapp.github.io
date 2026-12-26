@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://aurixapp.it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/privacy.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/privacy.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/privacy.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/privacy.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/privacy.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/privacy.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/privacy.html?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/privacy.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/privacy.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/privacy.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/privacy.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/privacy.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/privacy.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/privacy.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/privacy.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/privacy.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/privacy.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/privacy.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/privacy.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/privacy.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/privacy.html?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/privacy.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/privacy.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/privacy.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/privacy.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/privacy.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/privacy.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/privacy.html?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/privacy.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/privacy.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/privacy.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/privacy.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/privacy.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/privacy.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/privacy.html?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/privacy.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/privacy.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/privacy.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/privacy.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/privacy.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/privacy.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/privacy.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/privacy.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/privacy.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/privacy.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/privacy.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/privacy.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/privacy.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/terms.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/terms.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/terms.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/terms.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/terms.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/terms.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/terms.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/terms.html?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/terms.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/terms.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/terms.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/terms.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/terms.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/terms.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/terms.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/terms.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/terms.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/terms.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/terms.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/terms.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/terms.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/terms.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/terms.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/terms.html?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/terms.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/terms.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/terms.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/terms.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/terms.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/terms.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/terms.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/terms.html?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/terms.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/terms.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/terms.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/terms.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/terms.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/terms.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/terms.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/terms.html?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/terms.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/terms.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/terms.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/terms.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/terms.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/terms.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/terms.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/terms.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/terms.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/terms.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/terms.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/terms.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/terms.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/terms.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/terms.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/guidelines.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/guidelines.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/guidelines.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/guidelines.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/guidelines.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/guidelines.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/guidelines.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/guidelines.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/guidelines.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/guidelines.html?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/guidelines.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/guidelines.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/guidelines.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/guidelines.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/guidelines.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/guidelines.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/guidelines.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/guidelines.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/guidelines.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/guidelines.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/guidelines.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/guidelines.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/guidelines.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/guidelines.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/guidelines.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/guidelines.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/guidelines.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/guidelines.html?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/guidelines.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/guidelines.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/guidelines.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/guidelines.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/guidelines.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/guidelines.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/guidelines.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/guidelines.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/guidelines.html?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/guidelines.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/guidelines.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/guidelines.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/guidelines.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/guidelines.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/guidelines.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/guidelines.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/guidelines.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/guidelines.html?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/guidelines.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/guidelines.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/guidelines.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/guidelines.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/guidelines.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/guidelines.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/guidelines.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/guidelines.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/guidelines.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/guidelines.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/guidelines.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/guidelines.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/guidelines.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/guidelines.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/guidelines.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/guidelines.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/guidelines.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/child-safety.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/child-safety.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/child-safety.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/child-safety.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/child-safety.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/child-safety.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/child-safety.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/child-safety.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/child-safety.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/child-safety.html?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/child-safety.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/child-safety.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/child-safety.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/child-safety.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/child-safety.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/child-safety.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/child-safety.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/child-safety.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/child-safety.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/child-safety.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/child-safety.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/child-safety.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/child-safety.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/child-safety.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/child-safety.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/child-safety.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/child-safety.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/child-safety.html?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/child-safety.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/child-safety.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/child-safety.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/child-safety.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/child-safety.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/child-safety.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/child-safety.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/child-safety.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/child-safety.html?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/child-safety.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/child-safety.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/child-safety.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/child-safety.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/child-safety.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/child-safety.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/child-safety.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/child-safety.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/child-safety.html?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/child-safety.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/child-safety.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/child-safety.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/child-safety.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/child-safety.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/child-safety.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/child-safety.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/child-safety.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/child-safety.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/child-safety.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/child-safety.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/child-safety.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/child-safety.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/child-safety.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/child-safety.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/child-safety.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/child-safety.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/intimate-images.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/intimate-images.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/intimate-images.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/intimate-images.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/intimate-images.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/intimate-images.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/intimate-images.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/intimate-images.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/intimate-images.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/intimate-images.html?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/intimate-images.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/intimate-images.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/intimate-images.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/intimate-images.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/intimate-images.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/intimate-images.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/intimate-images.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/intimate-images.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/intimate-images.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/intimate-images.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/intimate-images.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/intimate-images.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/intimate-images.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/intimate-images.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/intimate-images.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/intimate-images.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/intimate-images.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/intimate-images.html?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/intimate-images.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/intimate-images.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/intimate-images.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/intimate-images.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/intimate-images.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/intimate-images.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/intimate-images.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/intimate-images.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/intimate-images.html?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/intimate-images.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/intimate-images.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/intimate-images.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/intimate-images.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/intimate-images.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/intimate-images.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/intimate-images.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/intimate-images.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/intimate-images.html?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/intimate-images.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/intimate-images.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/intimate-images.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/intimate-images.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/intimate-images.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/intimate-images.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/intimate-images.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/intimate-images.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/intimate-images.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/intimate-images.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/intimate-images.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/intimate-images.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/intimate-images.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/intimate-images.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/intimate-images.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/intimate-images.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/intimate-images.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/uk.html</loc>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/support.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/support.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/support.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/support.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/support.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/support.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/support.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/support.html?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/support.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/support.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/support.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/support.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/support.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/support.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/support.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/support.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/support.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/support.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/support.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/support.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/support.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/support.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/support.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/support.html?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/support.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/support.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/support.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/support.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/support.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/support.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/support.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/support.html?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/support.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/support.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/support.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/support.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/support.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/support.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/support.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/support.html?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/support.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/support.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/support.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/support.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/support.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/support.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/support.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/support.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/support.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/support.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/support.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/support.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/support.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/support.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/support.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/delete-account.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/delete-account.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/delete-account.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/delete-account.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/delete-account.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/delete-account.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/delete-account.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/delete-account.html?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/delete-account.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/delete-account.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/delete-account.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/delete-account.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/delete-account.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/delete-account.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/delete-account.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/delete-account.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/delete-account.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/delete-account.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/delete-account.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/delete-account.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/delete-account.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/delete-account.html?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/delete-account.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/delete-account.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/delete-account.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/delete-account.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/delete-account.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/delete-account.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/delete-account.html?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/delete-account.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/delete-account.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/delete-account.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/delete-account.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/delete-account.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/delete-account.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/delete-account.html?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/delete-account.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/delete-account.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/delete-account.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/delete-account.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/delete-account.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/delete-account.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://aurixapp.it/delete-account.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurixapp.it/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://aurixapp.it/delete-account.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurixapp.it/delete-account.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://aurixapp.it/delete-account.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aurixapp.it/delete-account.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aurixapp.it/delete-account.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aurixapp.it/delete-account.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurixapp.it/delete-account.html"/>
+  </url>
+</urlset>

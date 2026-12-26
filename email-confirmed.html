@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Si scrive a mano solo la parte main: testata, barra, piè di pagina e testi inglesi li mette scripts/web-prepara.cjs -->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src https://gdklnpmhmcuwzluiefiy.supabase.co; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confirm your email – Aurix</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="preload" href="fonts/Fredoka_600.woff?v=fb40c866" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=4381e31c">
+  <script src="js/texts.js?v=ae7b4b99" defer></script>
+  <script src="js/site.js?v=bac81ecf" defer></script>
+  <script src="js/confirm.js?v=8efce8f3" defer></script>
+</head>
+<body data-page="confirmed" data-title="ok.pageTitle">
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="img/aurix-logo.svg" alt="Aurix"></a>
+      <nav>
+        <a class="hide-sm" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <div class="lang" hidden><button class="lang-btn" type="button" aria-expanded="false" aria-controls="lang-menu"></button><div class="lang-menu" id="lang-menu"></div></div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="wrap">
+      <img class="mark" src="img/aurix-mark.svg" alt="" style="width:72px;height:auto;margin-bottom:12px">
+      <!-- Si vede una sola di queste parti: la sceglie js/confirm.js -->
+      <div role="status">
+        <div data-state="checking" hidden>
+          <h1 data-i18n="ok.pageTitle">Confirm your email</h1>
+          <p class="updated" data-i18n="ok.checking">Confirming your email…</p>
+        </div>
+        <div data-state="success" hidden>
+          <h1 data-i18n="ok.title">Email confirmed</h1>
+          <p class="updated" data-i18n="ok.lead">Thank you! Your Aurix account is active.</p>
+          <p data-i18n="ok.next">Go back to the Aurix app and sign in with your email and password.</p>
+        </div>
+        <div data-state="error" hidden>
+          <h1 data-i18n="ok.errorTitle">This link no longer works</h1>
+          <p data-i18n="ok.error">Maybe you already used it, or it expired. Try signing in in the app: if your email isn’t confirmed yet, sign up again to get a new link.</p>
+        </div>
+        <div data-state="wait" hidden>
+          <h1 data-i18n="ok.waitTitle">We couldn’t check your link</h1>
+          <p data-i18n="ok.wait">The connection dropped or the server didn’t answer. Wait a moment and try again.</p>
+          <button class="btn" type="button" id="ok-retry" data-i18n="ok.retry">Try again</button>
+        </div>
+        <div data-state="open" hidden>
+          <h1 data-i18n="ok.openTitle">Open the link in the email</h1>
+          <p data-i18n="ok.open">This page confirms your email when you open it from the link we sent you. Already confirmed? Just sign in in the Aurix app.</p>
+        </div>
+      </div>
+      <noscript><p class="note">This page needs JavaScript to confirm your email. Turn it on and open the link again, or write to us.</p></noscript>
+      <p class="ok-help" data-i18n="ok.help">Problems? Write to <a href="mailto:support@aurixapp.it">support@aurixapp.it</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <img src="img/aurix-logo.svg" alt="Aurix">
+      <nav>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav.terms">Terms</a>
+        <a href="guidelines.html" data-i18n="nav.guidelines">Guidelines</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="delete-account.html" data-i18n="nav.delete">Delete account</a>
+        <a href="child-safety.html" data-i18n="nav.childSafety">Child safety</a>
+        <a href="intimate-images.html" data-i18n="nav.intimate">Intimate images</a>
+      </nav>
+      <span data-i18n="footer.rights">© 2026 Aurix · VAT IT18809211008</span>
+    </div>
+  </footer>
+</body>
+</html>

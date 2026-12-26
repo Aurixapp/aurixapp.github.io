@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Si scrive a mano solo la parte main: testata, barra, piè di pagina e testi inglesi li mette scripts/web-prepara.cjs -->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurix – Discover new people</title>
+  <meta name="description" content="Discover new people from all over the world. If the like is mutual, you’re connected and swap socials.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurix">
+  <meta property="og:title" content="Aurix – Discover new people">
+  <meta property="og:description" content="Discover new people from all over the world. If the like is mutual, you’re connected and swap socials.">
+  <meta property="og:url" content="https://aurixapp.it/">
+  <meta property="og:image" content="https://aurixapp.it/img/link.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aurix. Your world. Your people. Your Aura.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="preload" href="fonts/Fredoka_600.woff?v=fb40c866" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=4381e31c">
+  <script src="js/texts.js?v=ae7b4b99" defer></script>
+  <script src="js/site.js?v=bac81ecf" defer></script>
+</head>
+<body data-page="home" data-title="home.title" data-desc="home.desc">
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="img/aurix-logo.svg" alt="Aurix"></a>
+      <nav>
+        <a class="hide-sm" href="#how" data-i18n="nav.how">How it works</a>
+        <a class="hide-sm" href="#safety" data-i18n="nav.safety">Safety</a>
+        <a class="hide-sm" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <div class="lang" hidden><button class="lang-btn" type="button" aria-expanded="false" aria-controls="lang-menu"></button><div class="lang-menu" id="lang-menu"></div></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: logo, slogan, tasti store e tre telefoni disegnati -->
+    <section class="hero">
+      <div class="glow violet"></div>
+      <div class="glow magenta"></div>
+      <div class="wrap">
+        <div>
+          <img class="hero-logo" src="img/aurix-logo.svg" alt="Aurix">
+          <h1 class="slogan" data-i18n="home.slogan">Your world. Your people. <span class="accent">Your Aura.</span></h1>
+          <p class="lead" data-i18n="home.lead">Discover new people from all over the world. Send a like — if it’s mutual, you’re connected, and only then do you swap socials.</p>
+          <div class="store-row">
+            <!-- Badge ufficiale Apple (lingua scelta in site.js). Il link lo mette scripts/web-prepara.cjs quando APP_LIVE è true -->
+            <span class="store-btn soon" data-before>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="1.8" width="12" height="20.4" rx="2.8" fill="none" stroke="#B89CFF" stroke-width="2"/><path d="M10.4 18.6h3.2" stroke="#B89CFF" stroke-width="2" stroke-linecap="round"/></svg>
+              <span><small data-i18n="store.soonApple">Coming soon on the</small><strong data-i18n="store.apple">App Store</strong></span>
+            </span>
+            <span class="appstore-badge" data-live hidden><img data-appstore-badge src="img/badges/appstore-en-us.svg" alt="Download on the App Store"></span>
+            <span class="store-btn soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#B89CFF" d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.6-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>
+              <span><small data-i18n="store.soon">Coming soon on</small><strong data-i18n="store.play">Google Play</strong></span>
+            </span>
+          </div>
+          <div class="follow" data-follow data-before hidden>
+            <p data-i18n="home.follow">Follow us to know when it’s out.</p>
+            <div class="follow-row">
+              <a class="follow-btn" href="https://www.instagram.com/aurixapp/" rel="noopener"><span class="soc ig" aria-hidden="true">&#xf16d;</span>Instagram</a>
+              <a class="follow-btn" href="https://www.tiktok.com/@aurixapp" rel="noopener"><span class="soc tt" aria-hidden="true">&#xe07b;</span>TikTok</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tre telefoni a ventaglio: Richieste, Discover, profilo di un amico (foto generate con IA, persone maggiorenni) -->
+        <div>
+        <div class="fan" aria-hidden="true">
+          <div class="phone side left">
+            <div class="phone-top"><span class="ptitle" data-i18n="phone.requests">Requests</span><span class="pill"><img src="img/aurix-mark.svg" alt=""><b data-num="1250">1,250</b></span></div>
+            <div class="req big">
+              <div class="photo" style="background-image:url('img/people/jakub.jpg')"></div>
+              <span class="aura-tag"><img src="img/aurix-mark.svg" alt="">AURA LIKE</span><span class="dots"><svg class="i" viewBox="0 0 512 512"><path d="M84 216Q97 212 111 216Q127 221 137 237Q153 262 137 287Q122 310 96 310Q70 310 55.5 287.5Q41 265 53 241Q63 221 84 216ZM246 215Q259 212 272 217Q297 226 302.5 251.5Q308 277 290 296Q275 310 256 310Q237 310 222.5 296Q208 282 208 262Q208 245 219 232Q230 219 246 215ZM404 216Q404 216 404 216Q417 212 431 216Q447 221 457 237Q473 262 457 287Q442 310 416 310Q390 310 375.5 287.5Q361 265 373 241Q383 221 404 216Z"/></svg></span>
+              <div class="band"><div><b class="who">Jakub <em>19</em></b><small class="from"><i class="flag cz"></i><span data-i18n="c.CZ">Czechia</span></small></div><span class="no"><svg class="i" viewBox="0 0 512 512"><path d="M136 127Q136 127 136 127Q145 124 154 128Q157 130 207 179Q207 179 256 228L306 179Q347 137 354 131.5Q361 126 369 126Q375 127 378 128Q387 133 390 141Q394 151 390 160Q388 163 339 213Q339 213 290 262L339 311Q379 351 385.5 358.5Q392 366 392 373Q392 384 385 391Q378 398 367 398Q360 398 352.5 391.5Q345 385 305 345Q305 345 256 296L207 345Q167 385 159.5 391.5Q152 398 145 398Q134 398 127 391Q120 384 120 373Q120 366 126.5 358.5Q133 351 173 311Q173 311 222 262L173 213Q133 172 126.5 165Q120 158 120 150Q120 133 136 127Z"/></svg></span><span class="yes"><svg class="i" viewBox="0 0 512 512"><path d="M148 71Q148 71 148 71Q163 69 180 72Q216 80 247 110Q254 118 256 118Q258 118 267 109Q296 80 332 72Q339 70 352 70Q365 70 373 72Q407 79 431 103Q455 127 462 161Q473 217 441 281Q406 351 313 421Q284 443 272.5 449.5Q261 456 247 453Q241 451 224 439Q84 341 56 242Q43 197 50 162Q61 107 110 82Q127 73 148 71Z"/></svg></span></div>
+            </div>
+            <div class="req-row">
+              <div class="req"><div class="photo" style="background-image:url('img/people/katya.jpg')"></div><div class="band"><b class="who">Katya <em>18</em></b><small class="from"><i class="flag ua"></i><span data-i18n="c.UA">Ukraine</span></small></div></div>
+              <div class="req"><div class="photo" style="background-image:url('img/people/nikola.jpg')"></div><div class="band"><b class="who">Nikola <em>18</em></b><small class="from"><i class="flag bg"></i><span data-i18n="c.BG">Bulgaria</span></small></div></div>
+            </div>
+            <div class="tabs"><span><svg class="i" viewBox="0 0 512 512"><path d="M242 55Q312 50 370 88Q387 100 403 116Q453 165 463 238Q464 245 464 262Q464 279 463 286Q453 359 403 409Q353 459 280 469Q273 470 256 470Q239 470 232 469Q159 459 109 409Q59 359 50 287Q40 212 82 148Q110 107 151.5 82.5Q193 58 242 55ZM226 208Q210 217 201 233Q199 237 175.5 295Q152 353 151 357Q150 361 152.5 364.5Q155 368 158 368Q160 368 220 343.5Q280 319 285 317Q301 309 310 292Q314 286 337.5 226.5Q361 167 361 164Q361 161 358.5 158.5Q356 156 354 156Q352 156 291.5 180.5Q231 205 226 208ZM248 240Q248 240 248 240Q261 235 272 245Q282 253 279.5 266.5Q277 280 265 284Q250 290 239 279Q228 268 234 253Q238 243 248 240Z"/></svg></span><span class="on"><svg class="i" viewBox="0 0 512 512"><path d="M148 71Q148 71 148 71Q163 69 180 72Q216 80 247 110Q254 118 256 118Q258 118 267 109Q296 80 332 72Q339 70 352 70Q365 70 373 72Q407 79 431 103Q455 127 462 161Q473 217 441 281Q406 351 313 421Q284 443 272.5 449.5Q261 456 247 453Q241 451 224 439Q84 341 56 242Q43 197 50 162Q61 107 110 82Q127 73 148 71Z"/></svg><u>3</u></span><span><svg class="i" viewBox="0 0 512 512"><path d="M320 88Q338 84 357 89Q379 94 394.5 109.5Q410 125 416 147Q418 155 418 169Q418 183 416 191Q409 220 389 239Q378 249 367 254Q352 262 336 262Q306 262 284 239Q266 222 259 202Q246 161 263.5 128Q281 95 320 88ZM141 118Q145 118 145 118Q153 117 167 121Q184 126 196 138Q216 158 216 188Q216 222 192 246Q163 275 128 263Q91 250 80 207Q75 187 80 170Q85 148 102 134Q118 120 141 118ZM349 120Q324 114 306 127Q288 140 286 163Q285 178 290 191Q296 210 311 221Q326 232 341 230Q356 227 368 214Q380 201 384 183Q389 165 383 150Q374 125 349 120ZM157 151Q147 149 136 152Q122 155 115 167Q109 177 110 191Q111 205 118 215Q131 235 149 234Q167 233 178 210.5Q189 188 180 170Q173 156 157 151ZM123 286Q131 285 151 285.5Q171 286 178 287Q207 293 216 300Q218 301 220 305Q224 313 219.5 320.5Q215 328 206 328Q202 328 196 325Q157 310 115 321Q77 330 59 356Q50 369 50 373Q50 374 104 374Q149 374 155.5 374.5Q162 375 166 379Q173 387 169 396Q166 403 158 405Q155 406 95 406H35L30 403Q21 399 17 388Q13 375 25 351Q32 337 43 326Q73 293 123 286ZM315 295Q322 294 343 295Q364 296 369 297Q426 306 461 341Q482 363 492 391Q495 401 495 409Q495 417 493 422Q488 432 478 436Q474 438 336.5 438Q199 438 195 436Q185 433 179 422Q176 416 176 409Q177 385 198 356Q211 339 228 327Q266 300 315 295ZM363 328Q363 328 363 328Q357 327 342 326.5Q327 326 323 326Q289 330 267 341Q237 355 221 379Q212 393 210 404Q210 404 209 406H336Q463 406 463 405Q463 401 455 386Q430 339 363 328Z"/></svg></span><span><svg class="i" viewBox="0 0 512 512"><path d="M241 55Q262 53 283 56Q332 62 373 90Q423 125 447 180Q484 267 444 352Q412 418 345 450Q275 483 201 463Q148 448 109.5 409.5Q71 371 56 319Q34 244 68 173Q83 141 108 116Q124 100 143 88Q188 58 241 55ZM284 88Q277 87 260 86.5Q243 86 236 87Q194 92 159 116Q90 162 81 245Q79 268 82 290Q90 338 122 376Q129 385 134 380Q147 363 162 353Q196 331 239 327Q301 321 350 353Q365 363 378 380Q383 385 390 376Q421 340 429 292Q431 282 431.5 263Q432 244 430 234Q420 177 380.5 137.5Q341 98 284 88ZM245 151Q245 151 245 151Q260 148 275 153Q310 163 321 196Q329 222 317 249.5Q305 277 280 288Q242 306 211 274Q194 256 189.5 231.5Q185 207 196 186Q210 156 245 151Z"/></svg></span></div>
+          </div>
+          <div class="phone side right">
+            <div class="phone-top"><span class="round"><svg class="i" viewBox="0 0 512 512"><path d="M322 95Q322 95 322 95Q329 93 337 96.5Q345 100 349 107Q355 118 349 129Q348 132 283 197Q283 197 218 262L283 327Q348 392 349 395Q353 402 351 410Q350 419 342.5 425Q335 431 326 430Q319 429 309 420Q299 411 239 351Q178 290 169 280Q160 270 160 262Q160 254 168.5 244.5Q177 235 237 175Q309 102 313.5 99Q318 96 322 95Z"/></svg></span><span class="acts"><span class="pill"><img src="img/aurix-mark.svg" alt=""><b data-num="1250">1,250</b></span><span class="gift"><svg class="i" viewBox="0 0 512 512"><path d="M185 40Q222 32 250 59L256 64L262 59Q282 40 308 39Q327 38 343 46Q365 57 376 78Q383 93 383 110Q384 127 377 141Q374 148 374.5 149Q375 150 400 150Q422 151 427.5 151.5Q433 152 440 157Q456 167 462 184Q464 190 464 206.5Q464 223 461 230Q457 241 448 249Q439 257 428 260Q421 262 347.5 262Q274 262 273 261Q272 260 272 205V150H256H240V205Q240 260 239 261Q238 262 164.5 262Q91 262 84 260Q73 257 64 249Q55 241 51 230Q48 223 48 206.5Q48 190 50 184Q56 167 72 157Q79 152 84.5 151.5Q90 151 112 150Q137 150 137.5 149Q138 148 135 141Q128 127 128.5 110Q129 93 136 78Q147 57 169 46Q177 42 185 40ZM207 71Q189 67 174.5 79Q160 91 160 110Q161 126 172 138Q180 146 188 148Q196 150 218 150H240V127Q240 100 235 91Q226 74 207 71ZM320 71Q305 68 291 77Q277 86 273 101Q272 105 272 127V150H294Q321 150 330 145Q346 138 350 121Q352 115 351.5 107Q351 99 348 93Q339 75 320 71ZM82 297 84 294H161Q238 294 239 295Q240 296 240 390V484L238 485Q236 486 190.5 486Q145 486 138 486Q115 483 99 467Q88 456 83 442L81 435L80 367V299ZM273 295Q273 295 273 295Q274 294 351 294Q351 294 428 294L430 297L432 299V367L431 435L429 442Q424 456 413 467Q397 483 374 486Q367 486 321.5 486Q276 486 274 485Q274 485 272 484V390Q272 296 273 295Z"/></svg></span><span class="round"><svg class="i" viewBox="0 0 512 512"><path d="M84 216Q97 212 111 216Q127 221 137 237Q153 262 137 287Q122 310 96 310Q70 310 55.5 287.5Q41 265 53 241Q63 221 84 216ZM246 215Q259 212 272 217Q297 226 302.5 251.5Q308 277 290 296Q275 310 256 310Q237 310 222.5 296Q208 282 208 262Q208 245 219 232Q230 219 246 215ZM404 216Q404 216 404 216Q417 212 431 216Q447 221 457 237Q473 262 457 287Q442 310 416 310Q390 310 375.5 287.5Q361 265 373 241Q383 221 404 216Z"/></svg></span></span></div>
+            <div class="prof-photo" style="background-image:url('img/people/alina.jpg')"></div>
+            <div class="prof-info">
+              <b class="who">Alina <em>19</em></b><small class="from"><i class="flag ua"></i><span data-i18n="c.UA">Ukraine</span></small>
+              <div class="socials"><span class="soc ig">&#xf16d;</span><span class="soc tt">&#xe07b;</span><span class="soc sc">&#xf2ab;</span><span class="soc tg">&#xf2c6;</span></div>
+            </div>
+          </div>
+          <div class="phone main">
+            <div class="phone-top"><span class="acts"><span class="round filt"><svg class="i" viewBox="0 0 512 512"><path d="M324 88Q339 84 353 89Q371 96 379 113L382 118H415Q448 118 452 119Q461 121 463.5 130Q466 139 459 145Q456 148 452.5 149Q449 150 415 150H381L380 153Q376 163 366 171Q342 191 314 177Q300 170 293 156L291 150H177Q63 150 59.5 149Q56 148 53 145Q46 139 48.5 130Q51 121 60 119Q64 118 177 118H291L293 112Q300 99 314 92Q319 89 324 88ZM344 121Q338 117 334 118Q333 118 331 119Q327 120 323.5 124.5Q320 129 320 134Q320 141 325.5 146Q331 151 338 150Q349 148 351.5 137Q354 126 344 121ZM166 215Q183 212 198 220Q212 227 219 240L221 246H335Q448 246 452 247Q461 249 463.5 258Q466 267 459 273Q456 276 452.5 277Q449 278 335 278H221L219 284Q216 289 210 295Q196 310 177 310Q159 310 146 299Q136 291 132 281L131 278H97Q63 278 59.5 277Q56 276 53 273Q46 267 48.5 258Q51 249 60 247Q64 246 97 246H130L132 242Q142 220 166 215ZM183 248Q170 241 163 254Q158 261 161.5 269Q165 277 174 278Q183 279 188.5 271.5Q194 264 191 256Q188 250 183 248ZM324 344Q339 340 353 345Q371 352 379 369L382 374H415Q448 374 452 375Q461 377 463.5 386Q466 395 459 401Q456 404 452.5 405Q449 406 415 406H381L380 409Q376 419 366 427Q342 447 314 433Q300 426 293 412L291 406H177Q63 406 59.5 405Q56 404 53 401Q46 395 48.5 386Q51 377 60 375Q64 374 177 374H291L293 368Q300 355 314 348Q319 345 324 344ZM344 377Q344 377 344 377Q338 373 334 374Q333 374 331 375Q327 376 323.5 380.5Q320 385 320 390Q320 397 325.5 402Q331 407 338 406Q349 404 351.5 393Q354 382 344 377Z"/></svg></span><span class="round rock"><svg class="i" viewBox="0 0 512 512"><path d="M414 40Q422 39 439 39Q456 39 461 40Q474 44 478 57Q484 84 474.5 126.5Q465 169 443 214Q404 296 344 343L337 348V356Q337 435 263 470Q229 486 206 486Q186 486 182 466Q181 462 184.5 430.5Q188 399 188 397Q188 395 187.5 394.5Q187 394 184 393Q176 392 171 388Q166 384 150 368Q134 352 130 346.5Q126 341 125 334Q124 331 123.5 330.5Q123 330 121 330Q118 330 87.5 333.5Q57 337 53 336Q44 335 38 328Q32 321 32 312Q32 301 39 279.5Q46 258 54 244Q90 181 162 181H169L176 173Q182 165 191 155Q229 114 292.5 81Q356 48 414 40ZM344 133Q330 129 317 132Q301 135 288.5 147Q276 159 272 175Q268 189 272 204Q279 233 307 244Q330 253 352.5 243Q375 233 384 209Q390 194 386 177Q383 161 371 149Q359 137 344 133ZM322 164Q324 163 330.5 163.5Q337 164 341 166Q351 171 354 182Q357 189 354 197Q351 208 341 213Q331 218 320 215Q309 211 305 200Q300 189 304 179Q310 168 322 164ZM99 344Q99 344 99 344Q120 339 125 353Q127 360 117 377Q109 391 109 396Q109 405 118 409Q125 412 140 403Q151 395 153 394Q159 391 166 394Q179 399 174 419Q167 444 147 454Q124 466 76 469Q58 471 52.5 465.5Q47 460 49 442Q53 387 67 366Q78 350 99 344Z"/></svg></span></span><span class="pill"><img src="img/aurix-mark.svg" alt=""><b data-num="1250">1,250</b></span></div>
+            <div class="switch"><span class="on"><svg class="i" viewBox="0 0 512 512"><path d="M242 55Q312 50 370 88Q387 100 403 116Q453 165 463 238Q464 245 464 262Q464 279 463 286Q453 359 403 409Q353 459 280 469Q273 470 256 470Q239 470 232 469Q159 459 109 409Q59 359 50 287Q40 212 82 148Q110 107 151.5 82.5Q193 58 242 55ZM226 208Q210 217 201 233Q199 237 175.5 295Q152 353 151 357Q150 361 152.5 364.5Q155 368 158 368Q160 368 220 343.5Q280 319 285 317Q301 309 310 292Q314 286 337.5 226.5Q361 167 361 164Q361 161 358.5 158.5Q356 156 354 156Q352 156 291.5 180.5Q231 205 226 208ZM248 240Q248 240 248 240Q261 235 272 245Q282 253 279.5 266.5Q277 280 265 284Q250 290 239 279Q228 268 234 253Q238 243 248 240Z"/></svg>Discover</span><span><svg class="i" viewBox="0 0 512 512"><path d="M82 7Q87 5 92.5 7Q98 9 100 13Q102 15 110.5 37Q119 59 120 61Q121 63 143 71.5Q165 80 169 82Q175 85 175.5 93Q176 101 170 105Q168 107 145 116Q122 125 120.5 126.5Q119 128 110 151Q101 174 99 176Q95 182 87.5 181.5Q80 181 76 176Q74 173 65.5 150Q57 127 55 126Q53 125 30.5 116Q8 107 6 106Q0 102 0 94Q0 88 5 83Q7 81 30.5 72Q54 63 55.5 61.5Q57 60 66 37Q76 10 82 7ZM392 40Q400 36 407 40Q411 42 414 47.5Q417 53 426 78Q439 110 440.5 111Q442 112 471 123Q505 136 508 140Q512 145 511.5 151.5Q511 158 506 162Q503 165 473.5 176Q444 187 442 188Q439 190 425 225Q416 249 413 254.5Q410 260 405 261Q396 264 389 257Q386 254 374.5 224.5Q363 195 362 192Q360 189 356.5 187.5Q353 186 318 172Q293 163 290 157Q284 147 293 138Q295 136 327 124Q359 112 360.5 110.5Q362 109 374 78Q386 47 387.5 44.5Q389 42 392 40ZM200 136Q200 136 200 136Q214 131 225 142Q225 142 230 146L251 201Q272 255 274 257.5Q276 260 279 261.5Q282 263 333.5 283Q385 303 388 305Q394 309 398 316Q402 326 398 336Q394 344 387 348Q385 349 333.5 369Q282 389 279 390.5Q276 392 274 394.5Q272 397 251 451Q251 451 230 506L225 510Q218 518 208 518Q195 518 188 508Q186 505 165 450.5Q144 396 141.5 393Q139 390 86.5 370Q34 350 30 349Q23 345 18 337Q14 328 17 319Q20 310 28 305Q31 303 83.5 283Q136 263 138.5 261Q141 259 142.5 257.5Q144 256 164.5 202Q185 148 187 145Q192 138 200 136Z"/></svg>Spotlight</span></div>
+            <div class="phone-card" style="background-image:url('img/people/zofia.jpg')">
+              <div class="pages"><s class="on"></s><s></s><s></s></div>
+              <span class="tag"><svg class="i" viewBox="0 0 512 512"><path d="M414 40Q422 39 439 39Q456 39 461 40Q474 44 478 57Q484 84 474.5 126.5Q465 169 443 214Q404 296 344 343L337 348V356Q337 435 263 470Q229 486 206 486Q186 486 182 466Q181 462 184.5 430.5Q188 399 188 397Q188 395 187.5 394.5Q187 394 184 393Q176 392 171 388Q166 384 150 368Q134 352 130 346.5Q126 341 125 334Q124 331 123.5 330.5Q123 330 121 330Q118 330 87.5 333.5Q57 337 53 336Q44 335 38 328Q32 321 32 312Q32 301 39 279.5Q46 258 54 244Q90 181 162 181H169L176 173Q182 165 191 155Q229 114 292.5 81Q356 48 414 40ZM344 133Q330 129 317 132Q301 135 288.5 147Q276 159 272 175Q268 189 272 204Q279 233 307 244Q330 253 352.5 243Q375 233 384 209Q390 194 386 177Q383 161 371 149Q359 137 344 133ZM322 164Q324 163 330.5 163.5Q337 164 341 166Q351 171 354 182Q357 189 354 197Q351 208 341 213Q331 218 320 215Q309 211 305 200Q300 189 304 179Q310 168 322 164ZM99 344Q99 344 99 344Q120 339 125 353Q127 360 117 377Q109 391 109 396Q109 405 118 409Q125 412 140 403Q151 395 153 394Q159 391 166 394Q179 399 174 419Q167 444 147 454Q124 466 76 469Q58 471 52.5 465.5Q47 460 49 442Q53 387 67 366Q78 350 99 344Z"/></svg><span data-i18n="phone.featured">Boosted</span></span><span class="dots"><svg class="i" viewBox="0 0 512 512"><path d="M84 216Q97 212 111 216Q127 221 137 237Q153 262 137 287Q122 310 96 310Q70 310 55.5 287.5Q41 265 53 241Q63 221 84 216ZM246 215Q259 212 272 217Q297 226 302.5 251.5Q308 277 290 296Q275 310 256 310Q237 310 222.5 296Q208 282 208 262Q208 245 219 232Q230 219 246 215ZM404 216Q404 216 404 216Q417 212 431 216Q447 221 457 237Q473 262 457 287Q442 310 416 310Q390 310 375.5 287.5Q361 265 373 241Q383 221 404 216Z"/></svg></span>
+              <div class="info"><b class="who">Zofia <em>19</em></b><small class="from"><i class="flag pl"></i><span data-i18n="c.PL">Poland</span></small></div>
+            </div>
+            <div class="phone-actions"><span class="undo"><svg class="i" viewBox="0 0 512 512"><path d="M232 80Q232 80 232 80Q235 78 240.5 78.5Q246 79 250 81Q254 85 255 91Q256 97 256 132Q256 167 256.5 171Q257 175 263 175Q275 175 295 179Q410 200 447 312Q462 355 464 415Q465 436 459 441Q448 452 437 441Q434 438 425 427Q397 393 367 376Q337 359 294 353Q280 352 268 351Q268 351 256 350V392Q256 425 255.5 431.5Q255 438 251 441Q242 450 231 443Q229 442 139.5 356.5Q50 271 48.5 266.5Q47 262 48.5 257.5Q50 253 139.5 167.5Q229 82 232 80Z"/></svg></span><span class="no"><svg class="i" viewBox="0 0 512 512"><path d="M136 127Q136 127 136 127Q145 124 154 128Q157 130 207 179Q207 179 256 228L306 179Q347 137 354 131.5Q361 126 369 126Q375 127 378 128Q387 133 390 141Q394 151 390 160Q388 163 339 213Q339 213 290 262L339 311Q379 351 385.5 358.5Q392 366 392 373Q392 384 385 391Q378 398 367 398Q360 398 352.5 391.5Q345 385 305 345Q305 345 256 296L207 345Q167 385 159.5 391.5Q152 398 145 398Q134 398 127 391Q120 384 120 373Q120 366 126.5 358.5Q133 351 173 311Q173 311 222 262L173 213Q133 172 126.5 165Q120 158 120 150Q120 133 136 127Z"/></svg></span><span class="like"><svg class="i" viewBox="0 0 512 512"><path d="M148 71Q148 71 148 71Q163 69 180 72Q216 80 247 110Q254 118 256 118Q258 118 267 109Q296 80 332 72Q339 70 352 70Q365 70 373 72Q407 79 431 103Q455 127 462 161Q473 217 441 281Q406 351 313 421Q284 443 272.5 449.5Q261 456 247 453Q241 451 224 439Q84 341 56 242Q43 197 50 162Q61 107 110 82Q127 73 148 71Z"/></svg></span><span class="aura"><img src="img/aurix-mark.svg" alt=""></span></div>
+            <div class="tabs"><span class="on"><svg class="i" viewBox="0 0 512 512"><path d="M242 55Q312 50 370 88Q387 100 403 116Q453 165 463 238Q464 245 464 262Q464 279 463 286Q453 359 403 409Q353 459 280 469Q273 470 256 470Q239 470 232 469Q159 459 109 409Q59 359 50 287Q40 212 82 148Q110 107 151.5 82.5Q193 58 242 55ZM226 208Q210 217 201 233Q199 237 175.5 295Q152 353 151 357Q150 361 152.5 364.5Q155 368 158 368Q160 368 220 343.5Q280 319 285 317Q301 309 310 292Q314 286 337.5 226.5Q361 167 361 164Q361 161 358.5 158.5Q356 156 354 156Q352 156 291.5 180.5Q231 205 226 208ZM248 240Q248 240 248 240Q261 235 272 245Q282 253 279.5 266.5Q277 280 265 284Q250 290 239 279Q228 268 234 253Q238 243 248 240Z"/></svg></span><span><svg class="i" viewBox="0 0 512 512"><path d="M146 71Q162 69 178 72Q192 74 206 81Q226 90 244 108L256 120L268 108Q286 90 305 81Q327 71 353 71Q379 71 401 82Q418 90 431 103Q454 127 462 162Q464 170 464 186Q464 219 454 249Q429 324 346 395Q293 439 269 451Q264 454 256 454Q248 454 243 451Q238 448 226 440Q141 380 99.5 326Q58 272 49 210Q48 202 48 186Q48 170 50 162Q59 121 90 95Q115 74 146 71ZM173 103Q173 103 173 103Q169 103 159.5 102.5Q150 102 147 103Q118 108 100 130Q86 146 82 168Q80 176 80.5 190.5Q81 205 82 213Q90 259 120 300.5Q150 342 208 387Q228 403 249 417Q249 417 256 422L263 417Q341 364 382 314Q416 271 427 227Q435 192 430 168Q426 147 413 131Q398 112 374 105Q358 100 340 103Q298 110 270 158Q265 166 256 166Q247 166 242 158Q214 111 173 103Z"/></svg><u>3</u></span><span><svg class="i" viewBox="0 0 512 512"><path d="M320 88Q338 84 357 89Q379 94 394.5 109.5Q410 125 416 147Q418 155 418 169Q418 183 416 191Q409 220 389 239Q378 249 367 254Q352 262 336 262Q306 262 284 239Q266 222 259 202Q246 161 263.5 128Q281 95 320 88ZM141 118Q145 118 145 118Q153 117 167 121Q184 126 196 138Q216 158 216 188Q216 222 192 246Q163 275 128 263Q91 250 80 207Q75 187 80 170Q85 148 102 134Q118 120 141 118ZM349 120Q324 114 306 127Q288 140 286 163Q285 178 290 191Q296 210 311 221Q326 232 341 230Q356 227 368 214Q380 201 384 183Q389 165 383 150Q374 125 349 120ZM157 151Q147 149 136 152Q122 155 115 167Q109 177 110 191Q111 205 118 215Q131 235 149 234Q167 233 178 210.5Q189 188 180 170Q173 156 157 151ZM123 286Q131 285 151 285.5Q171 286 178 287Q207 293 216 300Q218 301 220 305Q224 313 219.5 320.5Q215 328 206 328Q202 328 196 325Q157 310 115 321Q77 330 59 356Q50 369 50 373Q50 374 104 374Q149 374 155.5 374.5Q162 375 166 379Q173 387 169 396Q166 403 158 405Q155 406 95 406H35L30 403Q21 399 17 388Q13 375 25 351Q32 337 43 326Q73 293 123 286ZM315 295Q322 294 343 295Q364 296 369 297Q426 306 461 341Q482 363 492 391Q495 401 495 409Q495 417 493 422Q488 432 478 436Q474 438 336.5 438Q199 438 195 436Q185 433 179 422Q176 416 176 409Q177 385 198 356Q211 339 228 327Q266 300 315 295ZM363 328Q363 328 363 328Q357 327 342 326.5Q327 326 323 326Q289 330 267 341Q237 355 221 379Q212 393 210 404Q210 404 209 406H336Q463 406 463 405Q463 401 455 386Q430 339 363 328Z"/></svg></span><span><svg class="i" viewBox="0 0 512 512"><path d="M241 55Q262 53 283 56Q332 62 373 90Q423 125 447 180Q484 267 444 352Q412 418 345 450Q275 483 201 463Q148 448 109.5 409.5Q71 371 56 319Q34 244 68 173Q83 141 108 116Q124 100 143 88Q188 58 241 55ZM284 88Q277 87 260 86.5Q243 86 236 87Q194 92 159 116Q90 162 81 245Q79 268 82 290Q90 338 122 376Q129 385 134 380Q147 363 162 353Q196 331 239 327Q301 321 350 353Q365 363 378 380Q383 385 390 376Q421 340 429 292Q431 282 431.5 263Q432 244 430 234Q420 177 380.5 137.5Q341 98 284 88ZM245 151Q245 151 245 151Q260 148 275 153Q310 163 321 196Q329 222 317 249.5Q305 277 280 288Q242 306 211 274Q194 256 189.5 231.5Q185 207 196 186Q210 156 245 151Z"/></svg></span></div>
+          </div>
+          <div class="like-stamp">LIKE</div>
+        </div>
+        <p class="ai-note" data-i18n="home.aiNote">The people in these photos are examples created with AI.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Persone da tutto il mondo: card che scorrono da sole (riempite da js/site.js) -->
+    <section class="people">
+      <div class="wrap">
+        <h2 class="section-title reveal" data-i18n="home.peopleTitle">People from all over the world</h2>
+        <p class="section-sub reveal" data-i18n="home.peopleSub">New profiles to discover every day. Like the people you like: if it’s mutual, you’re connected.</p>
+      </div>
+      <div class="marquee" aria-hidden="true"><div class="track" id="people-track"></div></div>
+      <p class="ai-note" data-i18n="home.aiNote">The people in these photos are examples created with AI.</p>
+    </section>
+
+    <!-- Come funziona -->
+    <section id="how">
+      <div class="wrap">
+        <h2 class="section-title reveal" data-i18n="home.howTitle">How it works</h2>
+        <p class="section-sub reveal" data-i18n="home.howSub">Three steps, no chat to manage: socials unlock only when you like each other.</p>
+        <div class="steps">
+          <div class="card reveal"><div class="emoji">✨</div><div class="num">01</div><h3 data-i18n="home.step1.t">Discover</h3><p data-i18n="home.step1.p">Swipe through profiles: photos, bio and interests. You choose who to see with the filters.</p></div>
+          <div class="card reveal"><div class="emoji">💜</div><div class="num">02</div><h3 data-i18n="home.step2.t">Like</h3><p data-i18n="home.step2.p">Swipe right to like, or send an AURA LIKE to land at the top of their requests.</p></div>
+          <div class="card reveal"><div class="emoji">🔗</div><div class="num">03</div><h3 data-i18n="home.step3.t">Connect</h3><p data-i18n="home.step3.p">Mutual like? You’re connected and can see each other’s socials: Instagram, TikTok, Snapchat, Telegram and more.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sicurezza -->
+    <section id="safety" class="safety">
+      <div class="wrap">
+        <h2 class="section-title reveal" data-i18n="home.safetyTitle">Built for safety</h2>
+        <p class="section-sub reveal" data-i18n="home.safetySub">The rules are enforced in the database, not just in the app.</p>
+        <div class="safety-grid">
+          <div class="safety-item wide reveal"><span class="dot">🛡️</span><div><h3 data-i18n="home.safe0.t">14–17 and 18+ never mix</h3><p data-i18n="home.safe0.p">Two completely separate spaces: teens and adults can’t see each other, send likes or connect. You need to be at least 14 to join.</p></div></div>
+          <div class="safety-item reveal"><span class="dot">📵</span><div><h3 data-i18n="home.safe1.t">No phone number needed</h3><p data-i18n="home.safe1.p">We never ask for your number: you share your socials, when you choose to.</p></div></div>
+          <div class="safety-item reveal"><span class="dot">🔒</span><div><h3 data-i18n="home.safe2.t">Socials only when connected</h3><p data-i18n="home.safe2.p">No socials on the public profile: they appear only after a mutual like.</p></div></div>
+          <div class="safety-item reveal"><span class="dot">🌍</span><div><h3 data-i18n="home.safe3.t">Country only</h3><p data-i18n="home.safe3.p">Never a city or precise location: Aurix only shows the country, with its flag.</p></div></div>
+          <div class="safety-item reveal"><span class="dot">📷</span><div><h3 data-i18n="home.safe4.t">Checked photos</h3><p data-i18n="home.safe4.p">Every photo is checked before it goes live. Block and report on every profile.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Invito finale -->
+    <section class="cta">
+      <div class="wrap reveal">
+        <img class="mark" src="img/aurix-mark.svg" alt="">
+        <h2 class="section-title" data-i18n="home.ctaTitle">Your Aura is waiting</h2>
+        <p class="section-sub" style="margin-bottom:0" data-i18n="home.ctaSub">Aurix is coming to iPhone, and soon to Android.</p>
+        <div class="store-row">
+            <span class="store-btn soon" data-before>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="1.8" width="12" height="20.4" rx="2.8" fill="none" stroke="#B89CFF" stroke-width="2"/><path d="M10.4 18.6h3.2" stroke="#B89CFF" stroke-width="2" stroke-linecap="round"/></svg>
+              <span><small data-i18n="store.soonApple">Coming soon on the</small><strong data-i18n="store.apple">App Store</strong></span>
+            </span>
+            <span class="appstore-badge" data-live hidden><img data-appstore-badge src="img/badges/appstore-en-us.svg" alt="Download on the App Store"></span>
+            <span class="store-btn soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#B89CFF" d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.6-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>
+              <span><small data-i18n="store.soon">Coming soon on</small><strong data-i18n="store.play">Google Play</strong></span>
+            </span>
+        </div>
+        <div class="follow" data-follow hidden>
+            <p data-i18n="home.follow">Follow us to know when it’s out.</p>
+            <div class="follow-row">
+              <a class="follow-btn" href="https://www.instagram.com/aurixapp/" rel="noopener"><span class="soc ig" aria-hidden="true">&#xf16d;</span>Instagram</a>
+              <a class="follow-btn" href="https://www.tiktok.com/@aurixapp" rel="noopener"><span class="soc tt" aria-hidden="true">&#xe07b;</span>TikTok</a>
+            </div>
+          </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <img src="img/aurix-logo.svg" alt="Aurix">
+      <nav>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav.terms">Terms</a>
+        <a href="guidelines.html" data-i18n="nav.guidelines">Guidelines</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="delete-account.html" data-i18n="nav.delete">Delete account</a>
+        <a href="child-safety.html" data-i18n="nav.childSafety">Child safety</a>
+        <a href="intimate-images.html" data-i18n="nav.intimate">Intimate images</a>
+      </nav>
+      <span data-i18n="footer.rights">© 2026 Aurix · VAT IT18809211008</span>
+    </div>
+  </footer>
+</body>
+</html>

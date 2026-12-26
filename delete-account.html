@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Si scrive a mano solo la parte main: testata, barra, piè di pagina e testi inglesi li mette scripts/web-prepara.cjs -->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src https://gdklnpmhmcuwzluiefiy.supabase.co; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete your Aurix account</title>
+  <meta name="description" content="You can delete your account and all your data at any time.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurix">
+  <meta property="og:title" content="Delete your Aurix account">
+  <meta property="og:description" content="You can delete your account and all your data at any time.">
+  <meta property="og:url" content="https://aurixapp.it/delete-account.html">
+  <meta property="og:image" content="https://aurixapp.it/img/link.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aurix. Your world. Your people. Your Aura.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="preload" href="fonts/Fredoka_600.woff?v=fb40c866" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=4381e31c">
+  <script src="js/texts.js?v=ae7b4b99" defer></script>
+  <script src="js/site.js?v=bac81ecf" defer></script>
+</head>
+<body data-page="delete" data-title="del.title" data-desc="del.lead">
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="img/aurix-logo.svg" alt="Aurix"></a>
+      <nav>
+        <a class="hide-sm" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <div class="lang" hidden><button class="lang-btn" type="button" aria-expanded="false" aria-controls="lang-menu"></button><div class="lang-menu" id="lang-menu"></div></div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="wrap">
+      <h1 data-i18n="del.title">Delete your Aurix account</h1>
+      <p class="updated" data-i18n="del.lead">You can delete your account and all your data at any time.</p>
+
+      <h2 data-i18n="del.appTitle">In the app (fastest)</h2>
+      <ol class="steps-list">
+        <li data-i18n="del.app1">Open Aurix and tap the <b>My profile</b> icon (the last one, bottom right).</li>
+        <li data-i18n="del.app2">Scroll down to <b>Other</b> and tap <b>Delete account</b>.</li>
+        <li data-i18n="del.app3">Confirm: your account and data are deleted immediately.</li>
+      </ol>
+      <p class="note" data-live data-i18n="del.vip" hidden>Do you have VIP? Cancel the subscription too: deleting your account doesn’t stop the payments. On your iPhone open <b>Settings</b>, tap your name, then <b>Subscriptions</b> → <b>Aurix</b>.</p>
+
+      <h2 data-i18n="del.whatTitle">What gets deleted</h2>
+      <p data-i18n="del.what">Profile, photos, date of birth, country, linked socials, likes, connections, AURA balance and history, settings and notification devices. Photos rejected by moderation stay in a protected archive for up to 7 days, then are permanently deleted. A few things stay longer, for example the codes of payment receipts and, if we banned the account, a code of its email address: the full list is in the <a href="privacy.html">Privacy policy</a>, section 8.</p>
+
+      <h2 data-i18n="del.formTitle">Don’t have the app anymore?</h2>
+      <p data-i18n="del.formLead">Fill in the form with the email you signed up with. We’ll check that the account is yours and delete it within 30 days.</p>
+      <noscript><p class="note">This form needs JavaScript. You can also ask us by email: <a href="mailto:support@aurixapp.it">support@aurixapp.it</a>.</p></noscript>
+      <form id="delete-form" class="form" novalidate>
+        <label for="email" data-i18n="del.email">Account email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="nickname" data-i18n="del.nickname">Nickname (optional)</label>
+        <input id="nickname" name="nickname" type="text" maxlength="20">
+        <label for="reason" data-i18n="del.reason">Want to tell us why? (optional)</label>
+        <textarea id="reason" name="reason" maxlength="500"></textarea>
+        <!-- Campo trappola per i robot: le persone non lo vedono e lo lasciano vuoto. -->
+        <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <label class="check"><input type="checkbox" name="confirm"><span data-i18n="del.confirm">I understand that deletion is permanent and any remaining AURA will be lost.</span></label>
+        <!-- Spento finché site.js non è pronto: senza JavaScript non potrebbe partire -->
+        <button class="btn" type="submit" data-i18n="del.send" disabled>Send request</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <img src="img/aurix-logo.svg" alt="Aurix">
+      <nav>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav.terms">Terms</a>
+        <a href="guidelines.html" data-i18n="nav.guidelines">Guidelines</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="delete-account.html" data-i18n="nav.delete">Delete account</a>
+        <a href="child-safety.html" data-i18n="nav.childSafety">Child safety</a>
+        <a href="intimate-images.html" data-i18n="nav.intimate">Intimate images</a>
+      </nav>
+      <span data-i18n="footer.rights">© 2026 Aurix · VAT IT18809211008</span>
+    </div>
+  </footer>
+</body>
+</html>
