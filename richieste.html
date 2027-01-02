@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<!-- Pagina di servizio, solo per il moderatore: richieste Ambassador. Scritta tutta a mano; web-prepara.cjs mette solo i "?v=". -->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://gdklnpmhmcuwzluiefiy.supabase.co; font-src 'self'; connect-src https://gdklnpmhmcuwzluiefiy.supabase.co; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Richieste Ambassador – Aurix</title>
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="css/style.css?v=6967dcd7">
+  <script src="js/richieste.js?v=41e03ebd" defer></script>
+  <style>
+    main { max-width: 680px; margin: 0 auto; padding: 26px 16px 70px; } [hidden] { display: none !important; }
+    .rtop { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; } .rtop img { width: 52px; } .rtop h1 { margin: 0; font-size: 28px; line-height: 1.1; flex: 1; } .rtop button { background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; padding: 12px 4px; }
+    .tabs3 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 18px; } .tabs3 button { min-height: 48px; border: 0; border-radius: 14px; background: var(--surface); color: var(--text); font: 600 16px/1.2 'Fredoka', sans-serif; cursor: pointer; } .tabs3 button[aria-pressed=true] { background: linear-gradient(90deg, var(--primary), var(--magenta)); color: #fff; }
+    .rq { background: #140F20; border: 1.5px solid rgba(184, 156, 255, .3); border-radius: 22px; padding: 18px; margin-bottom: 14px; } .rq h2 { margin: 0; font-size: 21px; overflow-wrap: anywhere; } .rq .tk { display: inline-block; color: var(--magenta-text); font-weight: 600; text-decoration: none; padding: 4px 0; overflow-wrap: anywhere; } .rq p { margin: 4px 0; font-size: 15px; color: var(--text); overflow-wrap: anywhere; } .rq .when { color: var(--muted); }
+    .st { display: inline-block; margin: 8px 0 4px; padding: 5px 12px; border-radius: 999px; font-weight: 600; font-size: 14px; background: rgba(43, 214, 123, .16); color: #63E8A2; } .st.no { background: rgba(255, 176, 32, .16); color: #FFC35A; } .st.bad { background: rgba(255, 80, 100, .18); color: #FF8C9B; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; } .row > * { min-height: 48px; display: grid; place-items: center; border: 0; border-radius: 14px; font: 600 16px/1.2 'Fredoka', sans-serif; cursor: pointer; text-decoration: none; text-align: center; background: var(--surface); color: #fff; padding: 6px; } .row .yes { background: linear-gradient(90deg, var(--primary), var(--magenta)); } .row .wide { grid-column: 1 / -1; } .row button:disabled { opacity: .5; }
+    .log label { display: block; margin: 14px 0 6px; font-weight: 600; color: #fff; } .log input { width: 100%; box-sizing: border-box; padding: 14px; border-radius: 14px; border: 1.5px solid rgba(184, 156, 255, .4); background: #07040E; color: #fff; font: inherit; } .log .row { grid-template-columns: 1fr; }
+    .mo { border-radius: 16px; background: #1D1730; padding: 12px; margin-top: 12px; } .mo p { margin: 0 0 10px; } .wks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; } .wk, .vw { border: 0; border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; font-size: 14px; cursor: pointer; min-height: 56px; padding: 6px 4px; } .wk b { display: block; color: var(--muted); font-size: 18px; } .wk.ok { background: var(--primary); color: #fff; } .wk.ok b { color: #fff; } .wk.ko b { color: #FF7FCB; } .wk:disabled { opacity: .45; cursor: default; } .vw { width: 100%; margin-top: 8px; padding: 10px 12px; text-align: left; font-size: 16px; } .vw b { color: #fff; } .vw small { display: block; color: var(--muted); font-size: 14px; }
+    .so { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; } .so > * { border-radius: 99px; background: var(--surface); color: #fff; padding: 9px 14px; font-size: 15px; text-decoration: none; overflow-wrap: anywhere; } .so a { text-decoration: underline; text-underline-offset: 3px; }
+    .fr { border-top: 1px solid rgba(184, 156, 255, .25); margin-top: 14px; padding-top: 14px; } .fr > p { margin: 0 0 10px; } .fr details { border-radius: 16px; background: #1D1730; margin-bottom: 8px; } .fr summary { display: grid; grid-template-columns: 56px 1fr auto; gap: 12px; align-items: center; padding: 8px 12px 8px 8px; cursor: pointer; list-style: none; } .fr summary::-webkit-details-marker { display: none; } .fr .ph { width: 56px; height: 56px; border-radius: 14px; object-fit: cover; background: var(--surface); display: block; } .fr b { color: #fff; overflow-wrap: anywhere; } .fr small { display: block; color: var(--muted); font-size: 14px; } .fr summary .st { margin: 0; } .fr .in { padding: 4px 14px 14px; } .fr .in p { overflow-wrap: anywhere; } .fr .all { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; margin-top: 10px; } .fr .all img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 12px; background: var(--surface); }
+    .gold { margin-top: 12px; padding: 14px; border-radius: 16px; color: #3A1C00; background: linear-gradient(#FFEAAA, #FFBE45 55%, #FF9A2E); } .gold p { color: #3A1C00 !important; margin: 0 0 10px !important; } .gold button { width: 100%; min-height: 48px; border: 0; border-radius: 14px; font: 600 16px/1.2 'Fredoka', sans-serif; color: #fff; background: #3A1278; cursor: pointer; } .pay { margin: 10px 0; padding: 4px 14px; border-radius: 16px; background: #1D1730; } .pay div { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid rgba(184, 156, 255, .18); } .pay div:last-child { border: 0; } .pay small { display: block; color: var(--muted); font-size: 14px; } .pay b { color: #fff; overflow-wrap: anywhere; } .pay button { min-height: 40px; padding: 0 14px; border: 0; border-radius: 12px; background: var(--surface); color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
+    #msg { min-height: 24px; color: #FFC35A; font-weight: 600; } .none { text-align: center; color: var(--muted); padding: 50px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="rtop"><img src="img/corona.svg" alt=""><h1>Richieste Ambassador</h1><button id="out" type="button" hidden>Esci</button></div>
+    <p id="msg" role="status"></p>
+    <form class="rq log" id="login" hidden>
+      <p>Entra con l’account moderatore di Aurix (Mod).</p>
+      <label for="em">Email</label><input id="em" type="email" autocomplete="username" required>
+      <label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required>
+      <div class="row"><button class="yes" type="submit">Entra</button></div>
+    </form>
+    <div id="app" hidden><div class="tabs3" id="tabs"></div><div id="list"></div></div>
+    <noscript><p class="none">Serve JavaScript.</p></noscript>
+  </main>
+</body>
+</html>

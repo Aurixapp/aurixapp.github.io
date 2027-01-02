@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Si scrive a mano solo la parte main: testata, barra, piè di pagina e testi inglesi li mette scripts/web-prepara.cjs -->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src https://gdklnpmhmcuwzluiefiy.supabase.co; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Become an Aurix Ambassador</title>
+  <meta name="description" content="Post one short TikTok a week about Aurix, in your own style, and get Aurix VIP, AURA and money bonuses. For people aged 18 or over.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurix">
+  <meta property="og:title" content="Become an Aurix Ambassador">
+  <meta property="og:description" content="Post one short TikTok a week about Aurix, in your own style, and get Aurix VIP, AURA and money bonuses. For people aged 18 or over.">
+  <meta property="og:url" content="https://aurixapp.it/ambassador.html">
+  <meta property="og:image" content="https://aurixapp.it/img/link.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aurix. Your world. Your people. Your Aura.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="preload" href="fonts/Fredoka_600.woff?v=fb40c866" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=6967dcd7">
+  <script src="js/texts.js?v=e1518afa" defer></script>
+  <script src="js/ambassador-texts.js?v=89571758" defer></script>
+  <script src="js/site.js?v=b79c3bc4" defer></script>
+  <script src="js/ambassador.js?v=767de118" defer></script>
+</head>
+<body data-page="ambassador" data-title="amb.title" data-desc="amb.desc">
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="img/aurix-logo.svg" alt="Aurix"></a>
+      <nav>
+        <a class="hide-sm" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <div class="lang" hidden><button class="lang-btn" type="button" aria-expanded="false" aria-controls="lang-menu"></button><div class="lang-menu" id="lang-menu"></div></div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="amb">
+    <style>
+      .amb { --grad: linear-gradient(90deg, #B89CFF, #FF3DB4); --goldg: linear-gradient(180deg, #FFF0B8, #FFC24D 55%, #F59A2E); overflow: hidden; }
+      .amb section { padding: 64px 0; }
+      .amb .accent { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .amb .big-title { text-align: center; font-weight: 700; font-size: clamp(36px, 5.6vw, 62px); line-height: 1.05; letter-spacing: -.01em; margin: 0 auto 14px; max-width: 15em; text-wrap: balance; }
+      .amb .big-title + .section-sub { font-size: 18px; color: var(--text); margin-bottom: 40px; text-wrap: balance; }
+      .amb .btn { font: 700 19px/1.2 'Fredoka', 'RubikCyr', system-ui, sans-serif; padding: 17px 36px; margin: 0; background: linear-gradient(90deg, var(--primary), var(--magenta)); box-shadow: 0 8px 34px rgba(255, 61, 180, .45), inset 0 1px 0 rgba(255, 255, 255, .35); }
+      .amb .btn:hover { box-shadow: 0 10px 44px rgba(255, 61, 180, .7), inset 0 1px 0 rgba(255, 255, 255, .35); }
+      /* Inizio: la Terra dietro la card VIP */
+      .top { position: relative; padding: 40px 0 30px !important; background: radial-gradient(ellipse 60% 80% at 15% 30%, rgba(90, 40, 190, .5), transparent); }
+      .top .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px; min-height: 560px; }
+      .top h1 { font-weight: 700; font-size: clamp(42px, 6vw, 72px); line-height: 1; letter-spacing: -.015em; margin: 0 0 20px; text-wrap: balance; }
+      .top .lead { font-size: 20px; color: var(--text); margin-bottom: 30px; max-width: 480px; }
+      .stage { position: relative; height: 560px; text-align: left; }
+      .stage .earth { position: absolute; left: 50%; top: 50%; width: 760px; height: auto; max-width: none; transform: translate(-50%, -50%); -webkit-mask: radial-gradient(closest-side, #000 84%, transparent); mask: radial-gradient(closest-side, #000 84%, transparent); }
+      .top .wrap > div:first-child { position: relative; z-index: 3; }
+      .stage .vcard { position: absolute; left: 50%; top: 50%; width: 250px; height: 350px; margin: -175px 0 0 -125px; transform: rotate(-5deg); }
+      .stage > .crown { position: absolute; z-index: 2; left: 50%; top: 50%; width: 112px; margin: -238px 0 0 -122px; transform: rotate(-16deg); filter: drop-shadow(0 6px 18px rgba(255, 170, 60, .7)); }
+      .chip { position: absolute; z-index: 3; display: flex; align-items: center; gap: 8px; padding: 9px 17px; border-radius: 999px; background: rgba(14, 9, 26, .88); border: 2px solid var(--magenta); color: #fff; font: 700 20px/1.2 'Fredoka', 'RubikCyr', sans-serif; box-shadow: 0 0 24px rgba(255, 61, 180, .55); white-space: nowrap; animation: bob 5s ease-in-out infinite; }
+      .chip img { height: 18px; } .chip svg { width: 18px; fill: var(--magenta); }
+      .chip.c1 { left: calc(50% + 70px); top: 108px; --r: 6deg; } .chip.c2 { left: calc(50% - 224px); top: 318px; --r: -7deg; animation-delay: -1.7s; } .chip.c3 { left: calc(50% + 62px); top: 424px; --r: -4deg; animation-delay: -3.2s; }
+      .chip.gold { border-color: #FFC24D; color: #FFD27A; font-size: 27px; box-shadow: 0 0 26px rgba(255, 180, 70, .6); }
+      @keyframes bob { 0%, 100% { transform: rotate(var(--r)) translateY(0); } 50% { transform: rotate(var(--r)) translateY(-9px); } }
+      /* Regali: quattro riquadri grandi, ognuno con il suo disegno */
+      .gifts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+      .gift { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 190px; align-items: center; min-height: 220px; padding: 28px 12px 28px 30px; border-radius: 30px; overflow: hidden; border: 1.5px solid rgba(184, 156, 255, .35); background: radial-gradient(circle at 88% 50%, rgba(128, 81, 217, .75), transparent 62%), #120C20; }
+      .gift h3 { margin: 0 0 8px; font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.05; color: #fff; } .gift p { margin: 0; color: var(--text); font-size: 17px; line-height: 1.45; }
+      .gift .art { position: relative; height: 160px; display: grid; place-items: center; }
+      .gift.g1 { border-color: #FFC24D; background: radial-gradient(circle at 88% 50%, rgba(255, 170, 60, .6), transparent 62%), #1A1108; } .gift.g1 h3 { background: var(--goldg); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .gift.g3 { background: radial-gradient(circle at 88% 50%, rgba(255, 61, 180, .6), transparent 62%), #1A0A17; border-color: rgba(255, 61, 180, .55); } .gift.g4 { background: radial-gradient(circle at 88% 50%, rgba(90, 100, 255, .6), transparent 62%), #0C0D20; border-color: rgba(130, 140, 255, .5); }
+      .gift .crown { width: 150px; transform: rotate(8deg); filter: drop-shadow(0 8px 24px rgba(255, 160, 50, .75)); }
+      .orbit { width: 146px; height: 146px; border-radius: 50%; border: 2px dashed rgba(221, 200, 255, .55); display: grid; place-items: center; position: relative; } .orbit img { width: 98px; filter: drop-shadow(0 0 18px rgba(255, 61, 180, .9)); }
+      .orbit s { position: absolute; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #FF8AD3 40%, #B70CFF); box-shadow: 0 0 14px #FF3DB4; } .orbit s:nth-of-type(1) { top: -11px; left: 60px; } .orbit s:nth-of-type(2) { right: -11px; top: 60px; } .orbit s:nth-of-type(3) { bottom: -11px; left: 60px; } .orbit s:nth-of-type(4) { left: -11px; top: 60px; }
+      .bars { display: flex; align-items: flex-end; gap: 9px; height: 138px; position: relative; } .bars u { width: 25px; border-radius: 9px 9px 4px 4px; background: linear-gradient(180deg, #FF3DB4, #8051D9); } .bars u:last-of-type { background: linear-gradient(180deg, #FFD7F1, #FF3DB4 45%, #8051D9); box-shadow: 0 0 22px rgba(255, 61, 180, .8); }
+      .bars .pl { position: absolute; left: -12px; top: 2px; width: 58px; height: 58px; border-radius: 18px; background: #fff; display: grid; place-items: center; transform: rotate(-10deg); box-shadow: 0 8px 22px rgba(0, 0, 0, .5); } .bars .pl svg { width: 30px; fill: var(--magenta); }
+      .pair { position: relative; width: 168px; height: 130px; } .pair img { position: absolute; width: 98px; height: 98px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; border: 4px solid #fff; box-shadow: 0 8px 22px rgba(0, 0, 0, .5); } .pair img:nth-of-type(1) { left: 0; top: 0; } .pair img:nth-of-type(2) { right: 0; bottom: 0; }
+      .pair span { position: absolute; left: 62px; top: 42px; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--magenta); border: 3px solid #fff; } .pair svg { width: 24px; fill: #fff; }
+      /* Soldi: due biglietti d'oro */
+      .cash { background: radial-gradient(ellipse 62% 60% at 50% 55%, rgba(255, 160, 50, .24), transparent); }
+      .cash .accent, .keep .accent { background: var(--goldg); -webkit-background-clip: text; background-clip: text; }
+      .tickets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; max-width: 980px; margin: 0 auto; }
+      .tshade { filter: drop-shadow(0 12px 30px rgba(255, 150, 40, .35)); } .tshade:nth-child(1) { transform: rotate(-1.5deg); } .tshade:nth-child(2) { transform: rotate(1.5deg); }
+      .ticket { display: grid; grid-template-columns: 41% minmax(0, 1fr); min-height: 190px; border-radius: 24px; overflow: hidden; color: #2A1500; background: linear-gradient(115deg, #FFE9A8, #FFC24D 48%, #FF9F3D); -webkit-mask: radial-gradient(circle 15px at 41% 0, transparent 97%, #000) top / 100% 51% no-repeat, radial-gradient(circle 15px at 41% 100%, transparent 97%, #000) bottom / 100% 51% no-repeat; mask: radial-gradient(circle 15px at 41% 0, transparent 97%, #000) top / 100% 51% no-repeat, radial-gradient(circle 15px at 41% 100%, transparent 97%, #000) bottom / 100% 51% no-repeat; }
+      .ticket.big { background: linear-gradient(115deg, #FFD9F0, #FF7FCB 42%, #B45CFF); color: #22002E; }
+      .ticket .amt { display: grid; place-items: center; border-right: 3px dashed rgba(0, 0, 0, .32); } .ticket .amt b { font: 700 clamp(46px, 5.8vw, 70px)/1 'Fredoka', sans-serif; letter-spacing: -.03em; white-space: nowrap; }
+      .need { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 10px; } .need span { flex: 1 1 0; display: grid; justify-items: center; text-align: center; } .need svg { width: 32px; fill: currentColor; } .need b { font: 700 clamp(23px, 2.7vw, 30px)/1.2 'Fredoka', sans-serif; } .need small { font-size: 13.5px; font-weight: 600; line-height: 1.2; } .need em { font: 700 26px/1 'Fredoka', sans-serif; opacity: .55; }
+      .amb .fineprint { text-align: center; color: var(--muted); font-size: 15px; line-height: 1.5; max-width: 560px; margin: 30px auto 0; }
+      /* Il mese: quattro video */
+      .weeks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; list-style: none; margin: 0; padding: 18px 0 8px; }
+      .week { position: relative; } .week:nth-child(odd) { transform: rotate(-2deg); } .week:nth-child(even) { transform: rotate(2deg) translateY(14px); }
+      .wk { position: absolute; z-index: 2; top: -17px; left: 50%; transform: translateX(-50%); padding: 5px 17px; border-radius: 999px; white-space: nowrap; color: #fff; background: linear-gradient(90deg, var(--primary), var(--magenta)); font: 700 16px/1.5 'Fredoka', 'RubikCyr', sans-serif; box-shadow: 0 6px 18px rgba(255, 61, 180, .5); }
+      .clip { position: relative; aspect-ratio: 9 / 15; border-radius: 26px; overflow: hidden; border: 3px solid #fff; background: var(--surface); box-shadow: 0 16px 40px rgba(128, 81, 217, .5); } .clip img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .clip .play { position: absolute; left: 50%; top: 40%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, .92); } .clip .play svg { width: 28px; fill: var(--magenta); }
+      .side { position: absolute; z-index: 1; right: 9px; bottom: 96px; display: grid; gap: 13px; } .side svg { width: 25px; fill: #fff; filter: drop-shadow(0 1px 4px rgba(0, 0, 0, .7)); } .side svg:first-child { fill: #FF3D6E; }
+      .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 14px 14px; background: linear-gradient(transparent, rgba(8, 3, 18, .94) 62%); } .cap b { display: block; color: #fff; font: 700 19px/1.15 'Fredoka', 'RubikCyr', system-ui, sans-serif; } .cap i { display: inline-block; margin-top: 8px; padding: 1px 8px; border-radius: 6px; background: rgba(255, 255, 255, .2); color: #fff; font: 600 12px/1.6 'Fredoka', sans-serif; }
+      .tags { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin: 30px 0 0; } .tags strong { color: #fff; font: 700 18px/1.4 'Fredoka', 'RubikCyr', sans-serif; margin-right: 4px; } .tags span { padding: 7px 16px; border-radius: 999px; border: 1.5px solid var(--secondary); color: #fff; font-weight: 600; font-size: 15px; background: rgba(128, 81, 217, .28); }
+      /* Rinnovo: tre anelli */
+      .keep .crown { display: block; width: 92px; margin: 0 auto 14px; filter: drop-shadow(0 6px 22px rgba(255, 170, 60, .6)); }
+      .goals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: 940px; margin: 0 auto; } .goal { text-align: center; } .goal p { margin: 16px auto 0; max-width: 250px; color: #fff; font-size: 17px; line-height: 1.4; }
+      .ring { position: relative; width: 176px; margin: 0 auto; } .ring svg { display: block; transform: rotate(-90deg); } .ring circle { fill: none; stroke: #241B3A; stroke-width: 10; } .ring .on { stroke: url(#amb-ring); stroke-linecap: round; filter: drop-shadow(0 0 5px rgba(255, 61, 180, .8)); } .ring b { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font: 700 40px/1 'Fredoka', sans-serif; }
+      /* Modulo */
+      .join { background: radial-gradient(ellipse 70% 60% at 50% 60%, rgba(110, 50, 220, .5), transparent); } .join .wrap { max-width: 620px; }
+      .join .form { margin: 30px 0 0; padding: 32px; border: 2px solid transparent; border-radius: 30px; background: linear-gradient(#110B1E, #110B1E) padding-box, linear-gradient(120deg, #8051D9, #FF3DB4 60%, #FFC24D) border-box; box-shadow: 0 20px 70px rgba(183, 12, 255, .35); }
+      .join .form > label:first-of-type { margin-top: 0; } .join .form > label:not(.check) { color: #fff; font: 600 17px/1.4 'Fredoka', 'RubikCyr', system-ui, sans-serif; } .join .form input:not([type=checkbox]) { padding: 15px 16px; border-radius: 16px; border: 1.5px solid rgba(184, 156, 255, .4); background: #07040E; } .join .form input:focus-visible { border-color: var(--magenta); box-shadow: 0 0 0 3px rgba(255, 61, 180, .3); }
+      .join .check { margin: 14px 0 0; font-size: 16px; cursor: pointer; } .join .check input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--magenta); color-scheme: dark; }
+      .join .hint { margin: 7px 0 0; color: var(--muted); font-size: 14px; } .join .btn { width: 100%; margin-top: 26px; } .join .form-msg { margin-bottom: 0; } .join .form-msg:empty { display: none; } .join .form-msg.ok { font: 600 21px/1.4 'Fredoka', 'RubikCyr', system-ui, sans-serif; color: #fff; text-align: center; margin: 0; }
+      .join details { margin: 22px 0 0; border: 1.5px solid rgba(184, 156, 255, .4); border-radius: 16px; background: #07040E; } .join summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; cursor: pointer; list-style: none; color: var(--secondary); font-weight: 600; } .join summary::-webkit-details-marker { display: none; }
+      .join summary::after { content: ''; flex: none; width: 9px; height: 9px; border: solid currentColor; border-width: 2px 2px 0 0; transform: rotate(45deg); transition: transform .2s; } .join details[open] summary::after { transform: rotate(135deg); }
+      .terms { padding: 0 16px 16px; font-size: 15px; line-height: 1.55; } .terms h3 { font-size: 17px; margin: 20px 0 6px; } .terms ul { margin: 0; padding-left: 20px; } .terms li { padding: 3px 0; }
+      @media (max-width: 960px) { .gift { grid-template-columns: minmax(0, 1fr) 150px; padding-left: 22px; } .gift .art { transform: scale(.82); } }
+      @media (max-width: 860px) { .tickets { grid-template-columns: minmax(0, 1fr); max-width: 480px; } .gifts { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 0 auto; } .gift { min-height: 176px; } }
+      @media (max-width: 699px) {
+        .amb section { padding: 46px 0; } .top { padding: 30px 0 10px !important; } .top .wrap { grid-template-columns: minmax(0, 1fr); text-align: center; min-height: 0; gap: 0; } .top .lead { margin: 0 auto 24px; font-size: 18px; }
+        .stage { height: 470px; margin: 0 -24px; } .stage .earth { width: 560px; } .stage .vcard { width: 210px; height: 296px; margin: -138px 0 0 -105px; } .stage > .crown { width: 96px; margin: -194px 0 0 -106px; }
+        .chip { font-size: 17px; padding: 7px 14px; } .chip.gold { font-size: 23px; } .chip.c1 { left: calc(50% + 50px); top: 92px; } .chip.c2 { left: calc(50% - 178px); top: 262px; } .chip.c3 { left: calc(50% + 34px); top: 362px; }
+        .amb .big-title + .section-sub { font-size: 17px; margin-bottom: 30px; } .gift { padding: 20px 4px 20px 20px; grid-template-columns: minmax(0, 1fr) 132px; } .gift p { font-size: 16px; } .gift .art { transform: scale(.74); margin: 0 -24px; }
+        .weeks { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -24px; padding: 30px 32px 30px; scrollbar-width: none; } .week { flex: 0 0 66%; scroll-snap-align: center; }
+        .ticket { min-height: 160px; } .goals { grid-template-columns: minmax(0, 1fr); gap: 20px; max-width: 360px; } .goal { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: center; text-align: left; } .goal p { margin: 0; } .ring { width: 112px; } .ring b { font-size: 26px; } .join .form { padding: 24px 18px; }
+      }
+      @media (prefers-reduced-motion: reduce) { .chip { animation: none; transform: rotate(var(--r)); } }
+    </style>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="amb-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF3DB4"/><stop offset="1" stop-color="#9B6BFF"/></linearGradient></defs></svg>
+
+    <section class="top">
+      <div class="wrap">
+        <div>
+          <h1 data-i18n="amb.h1">Become an Aurix <span class="accent">Ambassador</span></h1>
+          <p class="lead" data-i18n="amb.lead">Post one short TikTok a week, in your own style. We give you Aurix VIP.</p>
+          <a class="btn" href="#join" data-i18n="amb.cta">I want to join</a>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <img class="earth" src="img/terra.webp" alt="" width="1000" height="1000">
+          <div class="vcard"><div class="vin"><img src="img/people/valeria.webp" alt="" width="480" height="640"><span class="vtag"><img src="img/aurix-mark.svg" alt="">VIP</span><span class="ai-mark">AI</span><div class="sinfo"><b class="who">Valeria <em>21</em></b><small class="from"><i class="flag mx"></i><span data-i18n="c.MX">Mexico</span></small></div></div></div>
+          <svg class="crown" viewBox="0 0 120 96" aria-hidden="true"><defs><linearGradient id="cr1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#FFC24D"/><stop offset="1" stop-color="#F08A24"/></linearGradient></defs><path d="M14 30 36 50 60 14l24 36 22-20-9 46H23z" fill="url(#cr1)" stroke="#FFF3CF" stroke-width="2.5" stroke-linejoin="round"/><path d="M23 76h74v9a4 4 0 0 1-4 4H27a4 4 0 0 1-4-4z" fill="#E67E1E"/><path d="M23 76h74v4H23z" fill="#FFE29A"/><circle cx="60" cy="12" r="7" fill="#FF3DB4" stroke="#FFD5EF" stroke-width="2"/><circle cx="13" cy="28" r="6" fill="#B89CFF" stroke="#EFE7FF" stroke-width="2"/><circle cx="107" cy="28" r="6" fill="#B89CFF" stroke="#EFE7FF" stroke-width="2"/><path d="m60 50 9 9-9 11-9-11z" fill="#FF3DB4" stroke="#FFD5EF" stroke-width="1.5"/><circle cx="36" cy="64" r="4" fill="#8051D9"/><circle cx="84" cy="64" r="4" fill="#8051D9"/></svg>
+          <span class="chip gold c1" data-i18n="amb.m2n">€50</span>
+          <span class="chip c2"><img src="img/aurix-mark.svg" alt="">+<b data-num="5000">5,000</b></span>
+          <span class="chip c3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1.5 1.5 0 0 0 2.3 1.3l11.6-7.5a1.5 1.5 0 0 0 0-2.6L9.3 3.2A1.5 1.5 0 0 0 7 4.5z"/></svg><b data-num="10000">10,000</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cosa si riceve -->
+    <section>
+      <div class="wrap">
+        <h2 class="big-title" data-i18n="amb.getT" style="margin-bottom:36px">Look what’s <span class="accent">yours</span></h2>
+        <div class="gifts">
+          <div class="gift g1"><div><h3 data-i18n="amb.g1t">Aurix VIP</h3><p data-i18n="amb.g1p">For 30 days, and again every month you stay.</p></div><div class="art" aria-hidden="true"><svg class="crown" viewBox="0 0 120 96" aria-hidden="true"><defs><linearGradient id="cr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#FFC24D"/><stop offset="1" stop-color="#F08A24"/></linearGradient></defs><path d="M14 30 36 50 60 14l24 36 22-20-9 46H23z" fill="url(#cr2)" stroke="#FFF3CF" stroke-width="2.5" stroke-linejoin="round"/><path d="M23 76h74v9a4 4 0 0 1-4 4H27a4 4 0 0 1-4-4z" fill="#E67E1E"/><path d="M23 76h74v4H23z" fill="#FFE29A"/><circle cx="60" cy="12" r="7" fill="#FF3DB4" stroke="#FFD5EF" stroke-width="2"/><circle cx="13" cy="28" r="6" fill="#B89CFF" stroke="#EFE7FF" stroke-width="2"/><circle cx="107" cy="28" r="6" fill="#B89CFF" stroke="#EFE7FF" stroke-width="2"/><path d="m60 50 9 9-9 11-9-11z" fill="#FF3DB4" stroke="#FFD5EF" stroke-width="1.5"/><circle cx="36" cy="64" r="4" fill="#8051D9"/><circle cx="84" cy="64" r="4" fill="#8051D9"/></svg></div></div>
+          <div class="gift g2"><div><h3 data-i18n="amb.g2t">2,000 AURA</h3><p data-i18n="amb.g2p">And a free boost, every week, included with VIP.</p></div><div class="art" aria-hidden="true"><div class="orbit"><img src="img/aurix-mark.svg" alt=""><s></s><s></s><s></s><s></s></div></div></div>
+          <div class="gift g3"><div><h3 data-i18n="amb.g3t">5,000 AURA</h3><p data-i18n="amb.g3p">For each of your videos that passes 10,000 views.</p></div><div class="art" aria-hidden="true"><div class="bars"><u style="height:24%"></u><u style="height:40%"></u><u style="height:66%"></u><u style="height:100%"></u><span class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1.5 1.5 0 0 0 2.3 1.3l11.6-7.5a1.5 1.5 0 0 0 0-2.6L9.3 3.2A1.5 1.5 0 0 0 7 4.5z"/></svg></span></div></div></div>
+          <div class="gift g4"><div><h3 data-i18n="amb.g4t">500 AURA</h3><p data-i18n="amb.g4p">For your friends: everyone who joins with your code and completes their profile.</p></div><div class="art" aria-hidden="true"><div class="pair"><img src="img/people/camille.webp" alt="" loading="lazy"><img src="img/people/hugo.webp" alt="" loading="lazy"><b class="ai-mark">AI</b><b class="ai-mark two">AI</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S2.5 15.3 2.5 8.8C2.5 5.8 4.8 3.5 7.6 3.5c1.8 0 3.5 1 4.4 2.5.9-1.5 2.6-2.5 4.4-2.5 2.8 0 5.1 2.3 5.1 5.3C21.5 15.3 12 21 12 21z"/></svg></span></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bonus in denaro. Se cambiano le cifre: qui, nei testi m1n/m2n e nell'accordo -->
+    <section class="cash">
+      <div class="wrap">
+        <h2 class="big-title" data-i18n="amb.moneyT">Your videos can <span class="accent">pay you</span></h2>
+        <p class="section-sub" data-i18n="amb.moneyS">Real money, on top of VIP and AURA. Every month we pay the highest level you reach.</p>
+        <div class="tickets">
+          <div class="tshade"><div class="ticket"><div class="amt"><b data-i18n="amb.m1n">€25</b></div><div class="need"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4.2"/><path d="M1.5 20c0-4 3.3-6.3 7.5-6.3S16.5 16 16.5 20z"/><circle cx="17.3" cy="9" r="3.2"/><path d="M18.3 20h4.2c0-3.3-2-5.4-5.2-5.5 1 1.4 1.2 3.5 1 5.5z"/></svg><b data-num="50">50</b><small data-i18n="amb.friends">friends</small></span><em>+</em><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1.5 1.5 0 0 0 2.3 1.3l11.6-7.5a1.5 1.5 0 0 0 0-2.6L9.3 3.2A1.5 1.5 0 0 0 7 4.5z"/></svg><b data-num="20000">20,000</b><small data-i18n="amb.views">views</small></span></div></div></div>
+          <div class="tshade"><div class="ticket big"><div class="amt"><b data-i18n="amb.m2n">€50</b></div><div class="need"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4.2"/><path d="M1.5 20c0-4 3.3-6.3 7.5-6.3S16.5 16 16.5 20z"/><circle cx="17.3" cy="9" r="3.2"/><path d="M18.3 20h4.2c0-3.3-2-5.4-5.2-5.5 1 1.4 1.2 3.5 1 5.5z"/></svg><b data-num="120">120</b><small data-i18n="amb.friends">friends</small></span><em>+</em><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1.5 1.5 0 0 0 2.3 1.3l11.6-7.5a1.5 1.5 0 0 0 0-2.6L9.3 3.2A1.5 1.5 0 0 0 7 4.5z"/></svg><b data-num="50000">50,000</b><small data-i18n="amb.views">views</small></span></div></div></div>
+        </div>
+        <p class="fineprint" style="color:var(--gold);font-weight:600" data-i18n="amb.moneyWho">Only for people who live outside Italy. By Revolut or bank transfer, to claim within 14 days of our confirmation.</p>
+        <p class="fineprint" data-i18n="amb.moneyN">Friends count if they join with your code, complete their profile and still use Aurix a week later.</p>
+      </div>
+    </section>
+
+    <!-- Cosa si fa: quattro video disegnati, uno a settimana -->
+    <section>
+      <div class="wrap">
+        <h2 class="big-title" data-i18n="amb.monthT">4 weeks. <span class="accent">4 TikToks.</span></h2>
+        <p class="section-sub" data-i18n="amb.monthS">4 short TikToks with Aurix in them. Use your own ideas, or ask us for a few.</p>
+        <ol class="weeks">
+          <li class="week"><span class="wk" data-i18n="amb.week1">Week 1</span><div class="clip"><img src="img/people/hina.webp" alt="" width="480" height="640" loading="lazy"><span class="ai-mark">AI</span><span class="side"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S2.5 15.3 2.5 8.8C2.5 5.8 4.8 3.5 7.6 3.5c1.8 0 3.5 1 4.4 2.5.9-1.5 2.6-2.5 4.4-2.5 2.8 0 5.1 2.3 5.1 5.3C21.5 15.3 12 21 12 21z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.7 2 11.2c0 2.6 1.5 4.9 3.8 6.4L5 21.5l4.6-2.3c.8.1 1.6.2 2.4.2 5.5 0 10-3.7 10-8.2S17.5 3 12 3z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4v4.3C6.3 9 3 14 2.5 20c2.6-3.8 6-5.5 11-5.5V19L22 11.5z"/></svg></span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1.5 1.5 0 0 0 2.3 1.3l11.6-7.5a1.5 1.5 0 0 0 0-2.6L9.3 3.2A1.5 1.5 0 0 0 7 4.5z"/></svg></span><div class="cap"><b data-i18n="amb.i1">Your first time on Aurix</b><i>Paid partnership</i></div></div></li>
+          <li class="week"><span class="wk" data-i18n="amb.week2">Week 2</span><div class="clip"><img src="img/people/luana.webp" alt="" width="480" height="640" loading="lazy"><span class="ai-mark">AI</span><span class="side"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S2.5 15.3 2.5 8.8C2.5 5.8 4.8 3.5 7.6 3.5c1.8 0 3.5 1 4.4 2.5.9-1.5 2.6-2.5 4.4-2.5 2.8 0 5.1 2.3 5.1 5.3C21.5 15.3 12 21 12 21z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.7 2 11.2c0 2.6 1.5 4.9 3.8 6.4L5 21.5l4.6-2.3c.8.1 1.6.2 2.4.2 5.5 0 10-3.7 10-8.2S17.5 3 12 3z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4v4.3C6.3 9 3 14 2.5 20c2.6-3.8 6-5.5 11-5.5V19L22 11.5z"/></svg></span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1.5 1.5 0 0 0 2.3 1.3l11.6-7.5a1.5 1.5 0 0 0 0-2.6L9.3 3.2A1.5 1.5 0 0 0 7 4.5z"/></svg></span><div class="cap"><b data-i18n="amb.i2">5 countries in 30 days</b><i>Paid partnership</i></div></div></li>
+          <li class="week"><span class="wk" data-i18n="amb.week3">Week 3</span><div class="clip"><img src="img/people/amara.webp" alt="" width="480" height="640" loading="lazy"><span class="ai-mark">AI</span><span class="side"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S2.5 15.3 2.5 8.8C2.5 5.8 4.8 3.5 7.6 3.5c1.8 0 3.5 1 4.4 2.5.9-1.5 2.6-2.5 4.4-2.5 2.8 0 5.1 2.3 5.1 5.3C21.5 15.3 12 21 12 21z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.7 2 11.2c0 2.6 1.5 4.9 3.8 6.4L5 21.5l4.6-2.3c.8.1 1.6.2 2.4.2 5.5 0 10-3.7 10-8.2S17.5 3 12 3z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4v4.3C6.3 9 3 14 2.5 20c2.6-3.8 6-5.5 11-5.5V19L22 11.5z"/></svg></span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1.5 1.5 0 0 0 2.3 1.3l11.6-7.5a1.5 1.5 0 0 0 0-2.6L9.3 3.2A1.5 1.5 0 0 0 7 4.5z"/></svg></span><div class="cap"><b data-i18n="amb.i3">Your story</b><i>Paid partnership</i></div></div></li>
+          <li class="week"><span class="wk" data-i18n="amb.week4">Week 4</span><div class="clip"><img src="img/people/elif.webp" alt="" width="480" height="640" loading="lazy"><span class="ai-mark">AI</span><span class="side"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S2.5 15.3 2.5 8.8C2.5 5.8 4.8 3.5 7.6 3.5c1.8 0 3.5 1 4.4 2.5.9-1.5 2.6-2.5 4.4-2.5 2.8 0 5.1 2.3 5.1 5.3C21.5 15.3 12 21 12 21z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.7 2 11.2c0 2.6 1.5 4.9 3.8 6.4L5 21.5l4.6-2.3c.8.1 1.6.2 2.4.2 5.5 0 10-3.7 10-8.2S17.5 3 12 3z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4v4.3C6.3 9 3 14 2.5 20c2.6-3.8 6-5.5 11-5.5V19L22 11.5z"/></svg></span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1.5 1.5 0 0 0 2.3 1.3l11.6-7.5a1.5 1.5 0 0 0 0-2.6L9.3 3.2A1.5 1.5 0 0 0 7 4.5z"/></svg></span><div class="cap"><b data-i18n="amb.i4">What you learned</b><i>Paid partnership</i></div></div></li>
+        </ol>
+        <p class="tags"><strong data-i18n="amb.everyT">In every video</strong><span data-i18n="amb.e2">#ad first</span><span data-i18n="amb.e3">“Paid partnership” on</span><span>@aurixapp</span><span>#aurixapp</span><span>#aurix</span></p>
+      </div>
+    </section>
+
+    <!-- Cosa serve per il rinnovo -->
+    <section class="keep">
+      <div class="wrap">
+        <svg class="crown" viewBox="0 0 120 96" aria-hidden="true"><defs><linearGradient id="cr3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#FFC24D"/><stop offset="1" stop-color="#F08A24"/></linearGradient></defs><path d="M14 30 36 50 60 14l24 36 22-20-9 46H23z" fill="url(#cr3)" stroke="#FFF3CF" stroke-width="2.5" stroke-linejoin="round"/><path d="M23 76h74v9a4 4 0 0 1-4 4H27a4 4 0 0 1-4-4z" fill="#E67E1E"/><path d="M23 76h74v4H23z" fill="#FFE29A"/><circle cx="60" cy="12" r="7" fill="#FF3DB4" stroke="#FFD5EF" stroke-width="2"/><circle cx="13" cy="28" r="6" fill="#B89CFF" stroke="#EFE7FF" stroke-width="2"/><circle cx="107" cy="28" r="6" fill="#B89CFF" stroke="#EFE7FF" stroke-width="2"/><path d="m60 50 9 9-9 11-9-11z" fill="#FF3DB4" stroke="#FFD5EF" stroke-width="1.5"/><circle cx="36" cy="64" r="4" fill="#8051D9"/><circle cx="84" cy="64" r="4" fill="#8051D9"/></svg>
+        <h2 class="big-title" data-i18n="amb.stayT">Keep your <span class="accent">crown</span></h2>
+        <p class="section-sub" data-i18n="amb.stayS">Reach these three and your VIP can go on for another month. The first month is a trial: stop whenever you like.</p>
+        <div class="goals">
+          <div class="goal"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="on" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="17 8"/></svg><b data-i18n="amb.s1n">4</b></div><p data-i18n="amb.s1p">TikToks in 30 days</p></div>
+          <div class="goal"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="on" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="78 22"/></svg><b data-i18n="amb.s2n">5,000</b></div><p data-i18n="amb.s2p">views in total, or 5 friends with your code and a complete profile</p></div>
+          <div class="goal"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="on" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="100 0"/></svg><b data-i18n="amb.s3n">100%</b></div><p data-i18n="amb.s3p">of your videos marked as ads</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modulo: lo manda js/ambassador.js alla Edge Function "ambassador-apply" -->
+    <section class="join" id="join">
+      <div class="wrap">
+        <h2 class="big-title" data-i18n="amb.formT">Ready? <span class="accent">Let’s go.</span></h2>
+        <noscript><p class="note">This form needs JavaScript. You can also write to us: <a href="mailto:support@aurixapp.it">support@aurixapp.it</a>.</p></noscript>
+        <form id="amb-form" class="form" novalidate>
+          <label for="a-name" data-i18n="amb.name">Name and surname</label>
+          <input id="a-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+          <label for="a-tiktok" data-i18n="amb.tiktok">Your TikTok</label>
+          <input id="a-tiktok" name="tiktok" type="text" placeholder="@" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="120" required>
+          <label for="a-email" data-i18n="amb.email">Email of your Aurix account</label>
+          <input id="a-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="a-hint">
+          <p class="hint" id="a-hint" data-i18n="amb.emailHint">Not on Aurix yet? Write the email you’ll sign up with.</p>
+          <p class="hint" data-i18n="amb.formWho">Money bonuses are only for people who live outside Italy.</p>
+          <!-- Campo trappola per i robot: le persone non lo vedono e lo lasciano vuoto. -->
+          <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+          <details><summary><span data-i18n="amb.read">Read the full agreement</span></summary><div class="terms"><p class="binding" data-i18n="legal.binding" hidden style="margin:0"></p><div data-i18n="amb.agreement"><h3>1. Who can join</h3><ul><li>You are at least 18 and of legal age in your country. Your Aurix account shows your real date of birth.</li><li>The TikTok account is yours and its followers are real.</li><li>You become an Ambassador when we confirm it by email.</li></ul><h3>2. What you do each month</h3><ul><li>You post at least 4 TikToks about Aurix in 30 days, at least one a week. The app is visible in the video. The ideas can be yours: if you want, we send you a few.</li><li>You post when you like, without waiting for our approval. No need to send us links: we look at the videos on your TikTok profile, which must be public. If a video breaks the rules or gives a wrong idea of Aurix, we can ask you to fix or remove it, and you do it as soon as you can.</li><li>Each video stays public for at least 30 days from the day you post it, unless we ask you to remove it.</li><li>At the end of the month you send us a few lines by email: what you like about Aurix and what we should improve. Say what you really think: a negative opinion never affects your renewal.</li></ul><h3>3. It is advertising, and it must show</h3><ul><li>In every video: #ad at the start of the caption and TikTok’s “Paid partnership” label turned on.</li><li>The caption always includes @aurixapp, #aurixapp and #aurix.</li><li>You follow TikTok’s rules and the advertising laws of your country.</li></ul><h3>4. What is not allowed</h3><ul><li>Saying things that are not true: made-up numbers, friends or results.</li><li>Presenting Aurix as a dating app, or sexual, offensive or dangerous content.</li><li>Showing minors, or other people’s profiles, photos or socials without their permission.</li><li>Buying views, followers or sign-ups, or creating fake accounts.</li><li>Offering money or gifts of your own to people for signing up. You can mention the AURA they get from us with your code.</li><li>Asking for store reviews in exchange for anything.</li></ul><h3>5. What you get</h3><ul><li>Aurix VIP for 30 days, renewed if the month goes well.</li><li>5,000 AURA for each video that passes 10,000 real views, once per video.</li><li>Money bonus: €25 or €50 for results within the same 30 days, as shown on this page. One bonus a month, the highest you reach. Friends count if they join with your invite code, complete their profile and still use Aurix a week later. Bought views and fake accounts don’t count.</li><li>The money bonus is only for people who live outside Italy, made the videos there and take part as private persons, with no invoice. People who live in Italy can still be Ambassadors, with VIP and AURA.</li><li>How you get the money: when we confirm your results, we email you and a button appears in the app. You have 14 days from the confirmation to claim the bonus; after that it expires. You choose Revolut, a European transfer (IBAN) or an international transfer, and sign the receipt online. We pay within 30 days of your request. We cover our transfer costs; your bank may charge its own. If none of these methods works in your country, we can’t pay the bonus in money.</li><li>We give you a personal code. People who join with it get 500 AURA once their profile is complete. You don’t get AURA for them, but they count towards your requirements and money bonuses.</li><li>VIP and AURA are not money and cannot be exchanged for money.</li></ul><h3>6. Renewal</h3><ul><li>The first month is a trial. At the end of each month we check the requirements: 4 videos posted, labels always present, and at least 5,000 views in total or 5 friends who joined with your personal code and completed their profile (an approved photo and a linked social).</li><li>If all are met, we can renew for another 30 days. If one is missing, your Ambassador role ends and VIP expires. AURA you already received stays yours.</li><li>If you break the important rules (hidden advertising, false claims, minors, bought numbers), it can end immediately.</li><li>You can stop whenever you like by writing to us. We can also close the program, and will let you know.</li></ul><h3>7. Your videos</h3><ul><li>Your videos stay yours. We can repost them on Aurix’s profiles and website, with credit, only if you tick the box. You can change your mind: from then on we stop using them.</li></ul><h3>8. Other things to know</h3><ul><li>You are independent: this is not employment and there is no exclusivity. Any tax on the benefits you receive is up to you.</li><li>We use the details you send only to run the program and delete them within 12 months after it ends. We delete your bank details as soon as we have paid; encrypted backup copies disappear within 60 days. We keep the receipts for as long as tax law requires. Your rights and contacts are in the <a href="privacy.html">Privacy policy</a>.</li><li>This agreement is with the operator of Aurix, named in the <a href="terms.html">Terms</a>. Italian law applies, together with the mandatory protections of your country. Questions? <a href="mailto:support@aurixapp.it">support@aurixapp.it</a></li></ul></div></div></details>
+          <label class="check"><input type="checkbox" name="adult"><span data-i18n="amb.c18">I’m 18 or older</span></label>
+          <label class="check"><input type="checkbox" name="terms"><span data-i18n="amb.cTerms">I’ve read and accept the Ambassador agreement</span></label>
+          <label class="check"><input type="checkbox" name="repost"><span data-i18n="amb.cRepost">You can repost my videos, with credit (optional)</span></label>
+          <button class="btn" type="submit" data-i18n="amb.send" disabled>Become an Ambassador</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <img src="img/aurix-logo.svg" alt="Aurix">
+      <nav>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav.terms">Terms</a>
+        <a href="guidelines.html" data-i18n="nav.guidelines">Guidelines</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="ambassador.html" data-i18n="nav.amb">Ambassador</a>
+        <a href="delete-account.html" data-i18n="nav.delete">Delete account</a>
+        <a href="child-safety.html" data-i18n="nav.childSafety">Child safety</a>
+        <a href="intimate-images.html" data-i18n="nav.intimate">Intimate images</a>
+      </nav>
+      <span data-i18n="footer.rights">© 2026 Aurix · VAT IT18809211008</span>
+    </div>
+  </footer>
+</body>
+</html>

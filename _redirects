@@ -1,0 +1,13 @@
+# Solo per Cloudflare: la pagina principale e gli indirizzi senza .html, come su GitHub Pages
+/ /index.html 200
+/ambassador /ambassador.html 200
+/child-safety /child-safety.html 200
+/delete-account /delete-account.html 200
+/email-confirmed /email-confirmed.html 200
+/guidelines /guidelines.html 200
+/intimate-images /intimate-images.html 200
+/privacy /privacy.html 200
+/richieste /richieste.html 200
+/support /support.html 200
+/terms /terms.html 200
+/uk /uk.html 200
